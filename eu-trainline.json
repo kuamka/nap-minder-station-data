@@ -1,0 +1,5086 @@
+{
+ "id": "eu-trainline",
+ "name": "European Rail (Trainline)",
+ "countries": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CZ",
+  "DE",
+  "DK",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IE",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "ME",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RS",
+  "SE",
+  "SK"
+ ],
+ "version": 26,
+ "generatedAt": "2026-09-18T13:26:05.511Z",
+ "source": "https://raw.githubusercontent.com/trainline-eu/stations/master/stations.csv",
+ "licence": "ODbL-1.0",
+ "attribution": "Station data © Trainline, licensed under ODbL 1.0",
+ "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "dataUrl": "https://github.com/kuamka/nap-minder-station-data",
+ "bounds": {
+  "latMin": 34,
+  "latMax": 71,
+  "lonMin": -25,
+  "lonMax": 45
+ },
+ "stations": [],
+ "overrides": {
+  "FR-WD-Q3063125": {
+   "main": true
+  },
+  "FR-WD-Q957709": {
+   "name": "Digne-les-Bains",
+   "main": true
+  },
+  "FR-WD-Q3096110": {
+   "main": true
+  },
+  "FR-WD-Q3098032": {
+   "main": true
+  },
+  "FR-WD-Q3095863": {
+   "main": true
+  },
+  "FR-WD-Q3096374": {
+   "main": true
+  },
+  "FR-WD-Q1836347": {
+   "name": "Pontrieux Halte"
+  },
+  "FR-WD-Q1810028": {
+   "main": true
+  },
+  "FR-WD-Q687470": {
+   "main": true
+  },
+  "FR-WD-Q3096269": {
+   "main": true
+  },
+  "FR-WD-Q3096827": {
+   "main": true
+  },
+  "FR-WD-Q2277923": {
+   "main": true
+  },
+  "FR-WD-Q1821433": {
+   "main": true
+  },
+  "FR-WD-Q2656916": {
+   "main": true
+  },
+  "FR-WD-Q1900901": {
+   "main": true
+  },
+  "FR-WD-Q952091": {
+   "main": true
+  },
+  "FR-WD-Q3097693": {
+   "main": true
+  },
+  "FR-WD-Q801356": {
+   "name": "Reims Ville",
+   "main": true
+  },
+  "FR-WD-Q3095667": {
+   "main": true
+  },
+  "FR-WD-Q3097595": {
+   "main": true
+  },
+  "FR-WD-Q801179": {
+   "main": true
+  },
+  "FR-WD-Q2717025": {
+   "main": true
+  },
+  "FR-WD-Q801098": {
+   "main": true
+  },
+  "FR-WD-Q2598042": {
+   "main": true
+  },
+  "FR-WD-Q2656688": {
+   "main": true
+  },
+  "FR-WD-Q2755422": {
+   "main": true
+  },
+  "FR-WD-Q2589735": {
+   "main": true
+  },
+  "FR-WD-Q3095950": {
+   "name": "Bellegarde-sur-Valserine",
+   "main": true
+  },
+  "FR-WD-Q2107509": {
+   "main": true
+  },
+  "FR-WD-Q2289209": {
+   "name": "Boulogne-sur-Mer Ville",
+   "main": true
+  },
+  "FR-WD-Q2260577": {
+   "main": true
+  },
+  "FR-WD-Q801473": {
+   "main": true
+  },
+  "FR-WD-Q657926": {
+   "main": true
+  },
+  "FR-WD-Q958671": {
+   "main": true
+  },
+  "FR-WD-Q662776": {
+   "main": true
+  },
+  "FR-WD-Q2553804": {
+   "main": true
+  },
+  "FR-WD-Q2443663": {
+   "main": true
+  },
+  "FR-WD-Q617882": {
+   "main": true
+  },
+  "FR-WD-Q2158090": {
+   "main": true
+  },
+  "FR-WD-Q962179": {
+   "main": true
+  },
+  "FR-WD-Q2650871": {
+   "main": true
+  },
+  "FR-WD-Q1965397": {
+   "name": "Orléans Centre",
+   "main": true
+  },
+  "FR-WD-Q3097546": {
+   "main": true
+  },
+  "FR-WD-Q1876295": {
+   "main": true
+  },
+  "FR-WD-Q658277": {
+   "main": true
+  },
+  "FR-WD-Q2727028": {
+   "main": true
+  },
+  "FR-WD-Q2422473": {
+   "main": true
+  },
+  "FR-WD-Q2649818": {
+   "main": true
+  },
+  "FR-WD-Q2424780": {
+   "main": true
+  },
+  "FR-WD-Q2046189": {
+   "main": true
+  },
+  "FR-WD-Q687462": {
+   "main": true
+  },
+  "FR-WD-Q962874": {
+   "main": true
+  },
+  "FR-WD-Q3097983": {
+   "main": true
+  },
+  "FR-WD-Q2743849": {
+   "main": true
+  },
+  "FR-WD-Q1818259": {
+   "main": true
+  },
+  "FR-WD-Q2077891": {
+   "main": true
+  },
+  "FR-WD-Q800564": {
+   "main": true
+  },
+  "FR-WD-Q2695245": {
+   "main": true
+  },
+  "FR-WD-Q3097105": {
+   "main": true
+  },
+  "FR-WD-Q3096414": {
+   "main": true
+  },
+  "FR-WD-Q3096413": {
+   "main": true
+  },
+  "FR-WD-Q3097082": {
+   "main": true
+  },
+  "FR-WD-Q2173596": {
+   "name": "Reichshoffen Ville",
+   "main": true
+  },
+  "FR-WD-Q801622": {
+   "main": true
+  },
+  "FR-WD-Q2092112": {
+   "main": true
+  },
+  "FR-WD-Q2074825": {
+   "name": "St-Blaise-la-Roche – Poutay"
+  },
+  "FR-WD-Q800424": {
+   "name": "Aéroport Paris Roissy Charles de Gaulle CDG",
+   "main": true
+  },
+  "FR-WD-Q3096232": {
+   "main": true
+  },
+  "FR-WD-Q2186722": {
+   "main": true
+  },
+  "FR-WD-Q2167884": {
+   "main": true
+  },
+  "FR-WD-Q2647962": {
+   "name": "Le Meux-la-Croix-St-Ouen"
+  },
+  "FR-WD-Q3096906": {
+   "name": "Loos-les-Lille"
+  },
+  "FR-WD-Q3096179": {
+   "main": true
+  },
+  "FR-WD-Q2111474": {
+   "name": "Boulogne-sur-Mer Tintelleries"
+  },
+  "FR-WD-Q3096253": {
+   "name": "Clermont-Ferrand la Pardieu"
+  },
+  "FR-WD-Q2189379": {
+   "name": "Clermont-Ferrand la Rotonde"
+  },
+  "FR-WD-Q509289": {
+   "name": "Brebières-Sud"
+  },
+  "FR-WD-Q2398073": {
+   "main": true
+  },
+  "FR-WD-Q801170": {
+   "main": true
+  },
+  "FR-WD-Q3096385": {
+   "main": true
+  },
+  "FR-WD-Q3096041": {
+   "name": "Bourgtheroulde-Thuit-Hébert"
+  },
+  "FR-WD-Q2830681": {
+   "main": true
+  },
+  "FR-WD-Q2204276": {
+   "main": true
+  },
+  "FR-WD-Q2188111": {
+   "main": true
+  },
+  "FR-WD-Q736869": {
+   "main": true
+  },
+  "FR-WD-Q2270053": {
+   "main": true
+  },
+  "FR-WD-Q2675810": {
+   "main": true
+  },
+  "FR-WD-Q2486002": {
+   "main": true
+  },
+  "FR-WD-Q3097319": {
+   "main": true
+  },
+  "FR-WD-Q3096039": {
+   "main": true
+  },
+  "FR-WD-Q3096159": {
+   "main": true
+  },
+  "FR-WD-Q2443094": {
+   "main": true
+  },
+  "FR-WD-Q3097092": {
+   "main": true
+  },
+  "FR-WD-Q2156458": {
+   "name": "Bussac-Forêt"
+  },
+  "FR-WD-Q3095639": {
+   "main": true
+  },
+  "FR-WD-Q2428557": {
+   "main": true
+  },
+  "FR-WD-Q2795225": {
+   "main": true
+  },
+  "FR-WD-Q3097190": {
+   "main": true
+  },
+  "FR-WD-Q3095715": {
+   "main": true
+  },
+  "FR-WD-Q3097480": {
+   "main": true
+  },
+  "FR-WD-Q3096228": {
+   "main": true
+  },
+  "FR-WD-Q3097060": {
+   "main": true
+  },
+  "FR-WD-Q2480414": {
+   "name": "Chasseneuil-du-Poitou"
+  },
+  "FR-WD-Q2395750": {
+   "main": true
+  },
+  "FR-WD-Q3096972": {
+   "main": true
+  },
+  "FR-WD-Q3097116": {
+   "main": true
+  },
+  "FR-WD-Q3097770": {
+   "main": true
+  },
+  "FR-WD-Q3098243": {
+   "main": true
+  },
+  "FR-WD-Q3097246": {
+   "main": true
+  },
+  "FR-WD-Q2241014": {
+   "name": "Alouette France"
+  },
+  "FR-WD-Q687664": {
+   "name": "Gironde-sur-Dropt"
+  },
+  "FR-WD-Q2545374": {
+   "main": true
+  },
+  "FR-WD-Q647634": {
+   "main": true
+  },
+  "FR-WD-Q3095682": {
+   "main": true
+  },
+  "FR-WD-Q3096433": {
+   "main": true
+  },
+  "FR-WD-Q1869132": {
+   "name": "Montaignac-St-Hippolyte"
+  },
+  "FR-WD-Q2054231": {
+   "main": true
+  },
+  "FR-WD-Q1903430": {
+   "name": "Aubazine – St-Hilaire"
+  },
+  "FR-WD-Q3098166": {
+   "name": "Les Quatre-Routes-du-Lot"
+  },
+  "FR-WD-Q2186957": {
+   "main": true
+  },
+  "FR-WD-Q389487": {
+   "name": "Marsac (Dordogne)"
+  },
+  "FR-WD-Q3097514": {
+   "name": "St-Cyprien-en-Dordogne"
+  },
+  "FR-WD-Q2379431": {
+   "main": true
+  },
+  "FR-WD-Q2360563": {
+   "main": true
+  },
+  "FR-WD-Q3096983": {
+   "name": "Marsac (Creuse)"
+  },
+  "FR-WD-Q2187825": {
+   "name": "L’Hospitalet-près-l’Andorre"
+  },
+  "FR-WD-Q2020955": {
+   "main": true
+  },
+  "FR-WD-Q3097369": {
+   "name": "Rabastens – Couffouleux"
+  },
+  "FR-WD-Q3096865": {
+   "main": true
+  },
+  "FR-WD-Q2134983": {
+   "name": "Luc-la-Primaube"
+  },
+  "FR-WD-Q2198706": {
+   "main": true
+  },
+  "FR-WD-Q2788094": {
+   "main": true
+  },
+  "FR-WD-Q2545346": {
+   "main": true
+  },
+  "FR-WD-Q3096346": {
+   "main": true
+  },
+  "FR-WD-Q3096192": {
+   "main": true
+  },
+  "FR-WD-Q2748547": {
+   "main": true
+  },
+  "FR-WD-Q2044263": {
+   "main": true
+  },
+  "FR-WD-Q3096057": {
+   "name": "Brassac-les-Mines – Ste-Florine"
+  },
+  "FR-WD-Q3095873": {
+   "name": "Épierre – St-Léger"
+  },
+  "FR-WD-Q2087872": {
+   "main": true
+  },
+  "FR-WD-Q2281291": {
+   "name": "Pontcharra-sur-Breda – Allevard"
+  },
+  "FR-WD-Q3097052": {
+   "name": "Moirans – La-Galifette"
+  },
+  "FR-WD-Q3097997": {
+   "name": "Villeneuve-lès-Maguelonne"
+  },
+  "FR-WD-Q3097971": {
+   "name": "Vic-la-Gardiole – Mireval"
+  },
+  "FR-WD-Q1937209": {
+   "name": "St-Féliu-d’Avail"
+  },
+  "FR-WD-Q2577756": {
+   "main": true
+  },
+  "FR-WD-Q3097523": {
+   "main": true
+  },
+  "FR-WD-Q3096754": {
+   "main": true
+  },
+  "FR-WD-Q3098165": {
+   "name": "Les Moutiers-en-Retz Centre",
+   "main": true
+  },
+  "FR-WD-Q3096753": {
+   "main": true
+  },
+  "FR-WD-Q405631": {
+   "main": true
+  },
+  "FR-WD-Q2268586": {
+   "main": true
+  },
+  "FR-WD-Q628887": {
+   "main": true
+  },
+  "FR-WD-Q2186882": {
+   "main": true
+  },
+  "FR-WD-Q744236": {
+   "main": true
+  },
+  "FR-WD-Q2008": {
+   "main": true
+  },
+  "FR-WD-Q2385584": {
+   "name": "Toulouse Gallieni Canceropôle"
+  },
+  "FR-WD-Q1891124": {
+   "main": true
+  },
+  "FR-WD-Q2762145": {
+   "main": true
+  },
+  "FR-WD-Q2847945": {
+   "main": true
+  },
+  "FR-WD-Q2541075": {
+   "main": true
+  },
+  "FR-WD-Q2013866": {
+   "main": true
+  },
+  "FR-WD-Q801167": {
+   "main": true
+  },
+  "FR-WD-Q1971525": {
+   "main": true
+  },
+  "FR-WD-Q1825470": {
+   "main": true
+  },
+  "FR-WD-Q801197": {
+   "main": true
+  },
+  "FR-WD-Q371217": {
+   "main": true
+  },
+  "FR-WD-Q2114830": {
+   "main": true
+  },
+  "FR-WD-Q3097136": {
+   "main": true
+  },
+  "FR-WD-Q738970": {
+   "main": true
+  },
+  "FR-WD-Q2180175": {
+   "main": true
+  },
+  "FR-WD-Q757180": {
+   "name": "Paris Gare de l’Est"
+  },
+  "FR-WD-Q745942": {
+   "name": "Paris Gare du Nord",
+   "main": true
+  },
+  "FR-WD-Q747541": {
+   "name": "Paris Gare de Lyon"
+  },
+  "FR-WD-Q2689067": {
+   "name": "Marseille St-Antoine"
+  },
+  "FR-WD-Q2653180": {
+   "main": true
+  },
+  "FR-WD-Q3097131": {
+   "main": true
+  },
+  "FR-WD-Q2783816": {
+   "name": "Aix-en-Provence Centre",
+   "main": true
+  },
+  "FR-WD-Q2199665": {
+   "main": true
+  },
+  "FR-WD-Q521237": {
+   "main": true
+  },
+  "FR-WD-Q2675849": {
+   "name": "St-Sébastien-sur-Loire Frêne Rond"
+  },
+  "FR-WD-Q3097525": {
+   "main": true
+  },
+  "FR-WD-Q3097650": {
+   "main": true
+  },
+  "FR-WD-Q3097710": {
+   "name": "Schweighouse-sur-Moder",
+   "main": true
+  },
+  "FR-WD-Q2158378": {
+   "main": true
+  },
+  "FR-WD-Q2691990": {
+   "main": true
+  },
+  "FR-WD-Q373449": {
+   "main": true
+  },
+  "FR-WD-Q2192230": {
+   "main": true
+  },
+  "CH-WD-Q800819": {
+   "main": true
+  },
+  "FR-WD-Q2099440": {
+   "main": true
+  },
+  "FR-WD-Q3088372": {
+   "main": true
+  },
+  "FR-WD-Q3097931": {
+   "main": true
+  },
+  "FR-WD-Q2749385": {
+   "main": true
+  },
+  "FR-WD-Q632708": {
+   "main": true
+  },
+  "FR-WD-Q3096043": {
+   "main": true
+  },
+  "FR-WD-Q801071": {
+   "name": "Le Creusot TGV"
+  },
+  "FR-WD-Q1949828": {
+   "main": true
+  },
+  "FR-WD-Q113482670": {
+   "name": "St-Gervais-les-Bains – Le Fayet"
+  },
+  "FR-WD-Q2373429": {
+   "main": true
+  },
+  "FR-WD-Q2606934": {
+   "main": true
+  },
+  "FR-WD-Q2784408": {
+   "main": true
+  },
+  "FR-WD-Q2361230": {
+   "main": true
+  },
+  "CH-WD-Q667201": {
+   "main": true
+  },
+  "BE-WD-Q800587": {
+   "main": true
+  },
+  "NL-WD-Q50719": {
+   "main": true
+  },
+  "BE-WD-Q2293791": {
+   "name": "Tubize"
+  },
+  "BE-WD-Q1892465": {
+   "name": "La Louvière Centre"
+  },
+  "BE-WD-Q800398": {
+   "main": true
+  },
+  "BE-WD-Q852880": {
+   "name": "Brussels-Airport-Zaventem"
+  },
+  "BE-WD-Q2043526": {
+   "name": "Charleroi-Central"
+  },
+  "BE-WD-Q800814": {
+   "main": true
+  },
+  "BE-WD-Q2530450": {
+   "name": "Herseaux"
+  },
+  "BE-WD-Q801116": {
+   "name": "Liège-Guillemins",
+   "main": true
+  },
+  "BE-WD-Q1951230": {
+   "name": "Namur"
+  },
+  "BE-WD-Q2234830": {
+   "name": "Verviers-Central"
+  },
+  "CH-WD-Q15964203": {
+   "name": "Puidoux-Chexbres"
+  },
+  "CH-WD-Q3096986": {
+   "main": true
+  },
+  "CH-WD-Q224494": {
+   "main": true
+  },
+  "CH-WD-Q669678": {
+   "main": true
+  },
+  "CH-WD-Q15964154": {
+   "main": true
+  },
+  "CH-WD-Q28870": {
+   "name": "Bern Hbf",
+   "main": true
+  },
+  "CH-WD-Q972299": {
+   "main": true
+  },
+  "CH-WD-Q1098098": {
+   "name": "Delémont"
+  },
+  "CH-WD-Q3067114": {
+   "name": "Fribourg"
+  },
+  "CH-WD-Q3097320": {
+   "name": "Porrentruy"
+  },
+  "ES-WD-Q5845696": {
+   "name": "El Arahal"
+  },
+  "ES-WD-Q3327085": {
+   "main": true
+  },
+  "ES-WD-Q3381144": {
+   "name": "Vitoria – Gasteiz"
+  },
+  "ES-WD-Q98502843": {
+   "name": "Villanueva del Rio y Minas"
+  },
+  "ES-WD-Q931922": {
+   "name": "Villalba de Guadarrama"
+  },
+  "ES-WD-Q8779988": {
+   "name": "A Rúa-Petín"
+  },
+  "ES-WD-Q3381113": {
+   "name": "Alegria de Alava-Dulantzi"
+  },
+  "ES-WD-Q8841689": {
+   "name": "Salvaterra de Miño"
+  },
+  "ES-WD-Q8779914": {
+   "name": "O Irixo"
+  },
+  "ES-WD-Q583245": {
+   "name": "Teixeiro"
+  },
+  "ES-WD-Q8841928": {
+   "name": "Segovia Estación"
+  },
+  "ES-WD-Q5641384": {
+   "name": "Pasaia"
+  },
+  "ES-WD-Q7415262": {
+   "name": "San Roque – La Línea"
+  },
+  "ES-WD-Q5845889": {
+   "name": "Cabezón del Pisuerga"
+  },
+  "ES-WD-Q8840949": {
+   "name": "Llançà"
+  },
+  "ES-WD-Q3497828": {
+   "name": "Sevilla San Bernardo"
+  },
+  "ES-WD-Q5663904": {
+   "name": "Elda Petrer"
+  },
+  "ES-WD-Q2179421": {
+   "name": "Sant Vicenç de Calders"
+  },
+  "ES-WD-Q5392062": {
+   "name": "Sabadell Sud"
+  },
+  "ES-WD-Q5560428": {
+   "name": "Gijón-Sanz Crespo"
+  },
+  "ES-WD-Q801214": {
+   "main": true
+  },
+  "ES-WD-Q5142578": {
+   "name": "Guillarei"
+  },
+  "ES-WD-Q1994013": {
+   "name": "Vilanova i la Geltrú"
+  },
+  "ES-WD-Q5845821": {
+   "main": true
+  },
+  "ES-WD-Q8842197": {
+   "name": "Vic"
+  },
+  "ES-WD-Q2608835": {
+   "name": "Alacant-Terminal",
+   "main": true
+  },
+  "ES-WD-Q800535": {
+   "name": "Bilbao Abando",
+   "main": true
+  },
+  "ES-WD-Q8779694": {
+   "name": "O Barco de Valdeorras"
+  },
+  "ES-WD-Q800446": {
+   "name": "Barcelona Passeig de Gràcia"
+  },
+  "ES-WD-Q800453": {
+   "main": true
+  },
+  "ES-WD-Q800449": {
+   "name": "Barcelona Estació de França"
+  },
+  "ES-WD-Q6392795": {
+   "name": "Oza de los Ríos"
+  },
+  "ES-WD-Q3325599": {
+   "name": "Castellón de la Plana"
+  },
+  "ES-WD-Q4891327": {
+   "name": "Granollers Centre"
+  },
+  "ES-WD-Q3329088": {
+   "name": "A Coruña-San Cristovo",
+   "main": true
+  },
+  "ES-WD-Q23093": {
+   "name": "Madrid Atocha",
+   "main": true
+  },
+  "ES-WD-Q6544198": {
+   "name": "Medina del Campo Estación",
+   "main": true
+  },
+  "ES-WD-Q3097333": {
+   "name": "Salou – Port Aventura"
+  },
+  "ES-WD-Q3394058": {
+   "name": "Pamplona/Iruña"
+  },
+  "ES-WD-Q3754797": {
+   "name": "Tarragona Estació",
+   "main": true
+  },
+  "ES-WD-Q8841588": {
+   "name": "Redondela de Galicia",
+   "main": true
+  },
+  "ES-WD-Q655770": {
+   "name": "San Fernando de Cádiz",
+   "main": true
+  },
+  "ES-WD-Q1102684": {
+   "name": "Valencia Estaciò Nord",
+   "main": true
+  },
+  "DE-WD-Q300706": {
+   "main": true
+  },
+  "DE-WD-Q203532": {
+   "main": true
+  },
+  "DE-WD-Q88387044": {
+   "name": "Baiersbronn Bf"
+  },
+  "DE-WD-Q818813": {
+   "main": true
+  },
+  "DE-WD-Q329460": {
+   "name": "Bad Friedrichshall-Jagstfeld"
+  },
+  "DE-WD-Q800464": {
+   "name": "Bergen (Oberbay)"
+  },
+  "DE-WD-Q682505": {
+   "main": true
+  },
+  "DE-WD-Q9254908": {
+   "name": "Erzingen (Baden)"
+  },
+  "DE-WD-Q440521": {
+   "main": true
+  },
+  "DE-WD-Q63120555": {
+   "name": "Gaggenau Bf"
+  },
+  "DE-WD-Q703918": {
+   "main": true
+  },
+  "DE-WD-Q122231726": {
+   "name": "Gernsbach Bf"
+  },
+  "DE-WD-Q513804": {
+   "name": "Frankfurt (M) Flughafen"
+  },
+  "DE-WD-Q800911": {
+   "name": "Herborn (Dillkr)"
+  },
+  "DE-WD-Q324775": {
+   "main": true
+  },
+  "DE-WD-Q125247334": {
+   "name": "Höfen (Enz) Bf"
+  },
+  "DE-WD-Q564788": {
+   "main": true
+  },
+  "DE-WD-Q821022": {
+   "main": true
+  },
+  "DE-WD-Q443661": {
+   "main": true
+  },
+  "DE-WD-Q801176": {
+   "main": true
+  },
+  "DE-WD-Q12809602": {
+   "name": "Mannheim-Friedrichsfeld"
+  },
+  "DE-WD-Q547338": {
+   "main": true
+  },
+  "DE-WD-Q3097181": {
+   "name": "Neuenburg (Baden)"
+  },
+  "DE-WD-Q1981065": {
+   "main": true
+  },
+  "DE-WD-Q472236": {
+   "main": true
+  },
+  "DE-WD-Q472955": {
+   "main": true
+  },
+  "DE-WD-Q543350": {
+   "name": "Oldenburg (Oldb)"
+  },
+  "DE-WD-Q464355": {
+   "main": true
+  },
+  "DE-WD-Q474433": {
+   "main": true
+  },
+  "DE-WD-Q322374": {
+   "main": true
+  },
+  "DE-WD-Q2146704": {
+   "main": true
+  },
+  "DE-WD-Q321599": {
+   "main": true
+  },
+  "DE-WD-Q138888": {
+   "main": true
+  },
+  "DE-WD-Q116018654": {
+   "name": "Rotenburg an der Fulda"
+  },
+  "DE-WD-Q801395": {
+   "name": "St Georgen"
+  },
+  "DE-WD-Q116018742": {
+   "name": "St Goar"
+  },
+  "DE-WD-Q870390": {
+   "main": true
+  },
+  "DE-WD-Q471599": {
+   "main": true
+  },
+  "DE-WD-Q2289576": {
+   "main": true
+  },
+  "DE-WD-Q325592": {
+   "main": true
+  },
+  "DE-WD-Q123384143": {
+   "name": "Bad Wildbad Bf"
+  },
+  "DE-WD-Q15709139": {
+   "name": "Wilhelmshaven Hbf",
+   "main": true
+  },
+  "DE-WD-Q320361": {
+   "main": true
+  },
+  "DE-WD-Q116019150": {
+   "name": "Werne an der Lippe"
+  },
+  "DE-WD-Q2464536": {
+   "name": "Türkheim (Bay) Bf"
+  },
+  "DE-WD-Q84920681": {
+   "name": "München Harras"
+  },
+  "DE-WD-Q453861": {
+   "main": true
+  },
+  "DE-WD-Q55423": {
+   "main": true
+  },
+  "DE-WD-Q6456": {
+   "main": true
+  },
+  "DE-WD-Q255951": {
+   "main": true
+  },
+  "DE-WD-Q706994": {
+   "main": true
+  },
+  "DE-WD-Q254647": {
+   "main": true
+  },
+  "DE-WD-Q320066": {
+   "name": "Neustadt (Weinstr) Hbf",
+   "main": true
+  },
+  "DE-WD-Q541041": {
+   "main": true
+  },
+  "DE-WD-Q84042287": {
+   "main": true
+  },
+  "DE-WD-Q325168": {
+   "main": true
+  },
+  "DE-WD-Q661069": {
+   "name": "Berlin Flughafen BER - Terminal 5"
+  },
+  "DE-WD-Q704354": {
+   "main": true
+  },
+  "DE-WD-Q564750": {
+   "main": true
+  },
+  "DE-WD-Q535612": {
+   "main": true
+  },
+  "DE-WD-Q631094": {
+   "main": true
+  },
+  "DE-WD-Q2642035": {
+   "main": true
+  },
+  "DE-WD-Q1954": {
+   "main": true
+  },
+  "DE-WD-Q682529": {
+   "main": true
+  },
+  "DE-WD-Q704394": {
+   "main": true
+  },
+  "DE-WD-Q567024": {
+   "main": true
+  },
+  "DE-WD-Q320682": {
+   "main": true
+  },
+  "DE-WD-Q476107": {
+   "main": true
+  },
+  "DE-WD-Q135607": {
+   "main": true
+  },
+  "DE-WD-Q319542": {
+   "name": "Fürth (Bay) Hbf",
+   "main": true
+  },
+  "DE-WD-Q406198": {
+   "main": true
+  },
+  "DE-WD-Q371816": {
+   "name": "Frankfurt (M) Flughafen Fernbf"
+  },
+  "DE-WD-Q473572": {
+   "main": true
+  },
+  "DE-WD-Q165368": {
+   "main": true
+  },
+  "DE-WD-Q462284": {
+   "main": true
+  },
+  "DE-WD-Q538828": {
+   "main": true
+  },
+  "DE-WD-Q1097": {
+   "main": true
+  },
+  "DE-WD-Q322693": {
+   "main": true
+  },
+  "DE-WD-Q467998": {
+   "main": true
+  },
+  "DE-WD-Q316403": {
+   "main": true
+  },
+  "DE-WD-Q676859": {
+   "name": "Heppenheim (Bergstr)"
+  },
+  "DE-WD-Q440416": {
+   "main": true
+  },
+  "DE-WD-Q472465": {
+   "main": true
+  },
+  "DE-WD-Q454898": {
+   "main": true
+  },
+  "DE-WD-Q688541": {
+   "main": true
+  },
+  "DE-WD-Q463906": {
+   "main": true
+  },
+  "DE-WD-Q564926": {
+   "main": true
+  },
+  "DE-WD-Q703916": {
+   "main": true
+  },
+  "DE-WD-Q15260243": {
+   "main": true
+  },
+  "DE-WD-Q564761": {
+   "name": "Münster (Westf) Hbf",
+   "main": true
+  },
+  "DE-WD-Q682583": {
+   "main": true
+  },
+  "DE-WD-Q472937": {
+   "main": true
+  },
+  "DE-WD-Q682609": {
+   "main": true
+  },
+  "DE-WD-Q127089": {
+   "main": true
+  },
+  "DE-WD-Q613766": {
+   "main": true
+  },
+  "DE-WD-Q667121": {
+   "main": true
+  },
+  "DE-WD-Q647973": {
+   "main": true
+  },
+  "DE-WD-Q106486427": {
+   "name": "Garmisch-Partenkirchen"
+  },
+  "DE-WD-Q529644": {
+   "main": true
+  },
+  "DE-WD-Q320986": {
+   "main": true
+  },
+  "DE-WD-Q320366": {
+   "main": true
+  },
+  "DE-WD-Q455960": {
+   "main": true
+  },
+  "DE-WD-Q469682": {
+   "main": true
+  },
+  "DE-WD-Q319977": {
+   "name": "Ludwigshafen (Rh) Hbf",
+   "main": true
+  },
+  "DE-WD-Q468107": {
+   "main": true
+  },
+  "DE-WD-Q682569": {
+   "main": true
+  },
+  "DE-WD-Q464303": {
+   "main": true
+  },
+  "DE-WD-Q266559": {
+   "main": true
+  },
+  "DE-WD-Q320175": {
+   "main": true
+  },
+  "DE-WD-Q564795": {
+   "main": true
+  },
+  "IT-WD-Q800761": {
+   "main": true
+  },
+  "IT-WD-Q800816": {
+   "main": true
+  },
+  "IT-WD-Q801193": {
+   "main": true
+  },
+  "IT-WD-Q801237": {
+   "main": true
+  },
+  "IT-WD-Q3095843": {
+   "name": "Oulx-Cesana-Clavière-Sestrières"
+  },
+  "IT-WD-Q3970657": {
+   "name": "Reggio di Calabria Centrale",
+   "main": true
+  },
+  "IT-WD-Q754485": {
+   "main": true
+  },
+  "IT-WD-Q801364": {
+   "main": true
+  },
+  "IT-WD-Q801523": {
+   "main": true
+  },
+  "IT-WD-Q801567": {
+   "main": true
+  },
+  "IT-WD-Q908640": {
+   "main": true
+  },
+  "LU-WD-Q3097920": {
+   "name": "Troisvierges"
+  },
+  "LU-WD-Q2317700": {
+   "name": "Wiltz"
+  },
+  "LU-WD-Q3073750": {
+   "name": "Dudelange-Ville"
+  },
+  "LU-WD-Q2017284": {
+   "name": "Diekirch"
+  },
+  "LU-WD-Q3067847": {
+   "name": "Kautenbach"
+  },
+  "LU-WD-Q801140": {
+   "name": "Luxembourg",
+   "main": true
+  },
+  "LU-WD-Q801342": {
+   "name": "Pétange"
+  },
+  "LU-WD-Q2805202": {
+   "main": true
+  },
+  "NL-WD-Q200704": {
+   "main": true
+  },
+  "NL-WD-Q801388": {
+   "main": true
+  },
+  "NL-WD-Q575655": {
+   "main": true
+  },
+  "PT-WD-Q531789": {
+   "main": true
+  },
+  "PT-WD-Q801328": {
+   "main": true
+  },
+  "PT-WD-Q552174": {
+   "name": "Vila Real de San António Guad"
+  },
+  "FR-WD-Q2462992": {
+   "name": "Vitrolles Aéroport Marseille-Provence TER"
+  },
+  "FR-WD-Q1884909": {
+   "name": "St-Sébastien-sur-Loire Pas Enchantés"
+  },
+  "FR-WD-Q2802667": {
+   "name": "Hendaye-Plage – Les Deux Jumeaux"
+  },
+  "IT-WD-Q800557": {
+   "main": true
+  },
+  "ES-WD-Q2783545": {
+   "name": "Figueres – Vilafant",
+   "main": true
+  },
+  "PL-WD-Q693034": {
+   "main": true
+  },
+  "HU-WD-Q841167": {
+   "main": true
+  },
+  "AT-WD-Q699533": {
+   "main": true
+  },
+  "DE-WD-Q322806": {
+   "main": true
+  },
+  "DE-WD-Q323893": {
+   "main": true
+  },
+  "DE-WD-Q318930": {
+   "main": true
+  },
+  "DE-WD-Q14549950": {
+   "main": true
+  },
+  "DE-WD-Q543921": {
+   "main": true
+  },
+  "DE-WD-Q17521468": {
+   "main": true
+  },
+  "DE-WD-Q116247": {
+   "main": true
+  },
+  "DE-WD-Q636700": {
+   "main": true
+  },
+  "DE-WD-Q110402400": {
+   "name": "Schöneck (Vogtl) Ferienpark"
+  },
+  "DE-WD-Q116019241": {
+   "main": true
+  },
+  "DE-WD-Q19460179": {
+   "name": "Hamburg Alte Wöhr"
+  },
+  "DE-WD-Q69863116": {
+   "name": "Ascheberg (Westf)"
+  },
+  "DE-WD-Q201611": {
+   "name": "Hückelhoven-Baal"
+  },
+  "DE-WD-Q119854102": {
+   "name": "Neumarkt-St Veit"
+  },
+  "DE-WD-Q65557089": {
+   "main": true
+  },
+  "DE-WD-Q4732127": {
+   "name": "Hamburg-Allermöhe"
+  },
+  "DE-WD-Q4842883": {
+   "name": "Hamburg-Bahrenfeld"
+  },
+  "DE-WD-Q116018235": {
+   "name": "Berghausen (b Wittgenstein)"
+  },
+  "DE-WD-Q18619176": {
+   "name": "Hamburg Billwerder-Moorfleet"
+  },
+  "DE-WD-Q4956029": {
+   "name": "Brake (b Bielefeld)"
+  },
+  "DE-WD-Q4956016": {
+   "name": "Brake (Unterweser)"
+  },
+  "DE-WD-Q110915426": {
+   "name": "Bremen-Vegesack"
+  },
+  "DE-WD-Q116017456": {
+   "name": "Krumbach (Schw) Schule"
+  },
+  "DE-WD-Q800567": {
+   "name": "Brilon Stadt"
+  },
+  "DE-WD-Q92287655": {
+   "name": "Kloster Bronnbach"
+  },
+  "DE-WD-Q800582": {
+   "name": "Brügge (Westf)"
+  },
+  "DE-WD-Q55606165": {
+   "name": "Burgholzhausen vor der Höhe"
+  },
+  "DE-WD-Q5299009": {
+   "name": "Dortmund-Nette/Oestrich"
+  },
+  "DE-WD-Q116016506": {
+   "name": "Eichen (Kr Siegen)"
+  },
+  "DE-WD-Q108447915": {
+   "name": "Nidderau-Eichen"
+  },
+  "DE-WD-Q17122385": {
+   "name": "Erbach (Odenw)"
+  },
+  "DE-WD-Q72541966": {
+   "name": "Erdmannhausen-Rielingshausen"
+  },
+  "DE-WD-Q20170857": {
+   "name": "Forchheim (b Karlsruhe)"
+  },
+  "DE-WD-Q476165": {
+   "name": "Frankfurt (M) Mühlberg"
+  },
+  "DE-WD-Q338162": {
+   "name": "Frankfurt (M) Lokalbahnhof"
+  },
+  "DE-WD-Q323630": {
+   "name": "Frankfurt am Main - Stadion"
+  },
+  "DE-WD-Q476180": {
+   "name": "Frankfurt (M) Ostendstraße"
+  },
+  "DE-WD-Q9263305": {
+   "name": "Frankfurt (M) Stresemannallee"
+  },
+  "DE-WD-Q92191964": {
+   "name": "Freyung Bf"
+  },
+  "DE-WD-Q116016840": {
+   "name": "Friedrich Wilhelmshütte"
+  },
+  "DE-WD-Q19412939": {
+   "name": "Hamburg Friedrichsberg"
+  },
+  "DE-WD-Q61602966": {
+   "name": "Furth (b Deisenhofen)"
+  },
+  "DE-WD-Q108704642": {
+   "name": "Geislingen (Steige) West"
+  },
+  "DE-WD-Q28656485": {
+   "name": "Gundelfingen (Breisgau)"
+  },
+  "DE-WD-Q110022439": {
+   "name": "Hagen-Oberhagen"
+  },
+  "DE-WD-Q5454411": {
+   "name": "Hamburg-Fischbek"
+  },
+  "DE-WD-Q7607259": {
+   "name": "Hamburg-Stellingen"
+  },
+  "DE-WD-Q16830551": {
+   "name": "Hannover-Linden/Fischerhof"
+  },
+  "DE-WD-Q800891": {
+   "name": "Hamburg Hasselbrook"
+  },
+  "DE-WD-Q2789648": {
+   "name": "Hattingen (R) Mitte"
+  },
+  "DE-WD-Q51507707": {
+   "name": "Hausen im Tal"
+  },
+  "DE-WD-Q5875382": {
+   "name": "Hamburg Hochkamp"
+  },
+  "DE-WD-Q19601658": {
+   "name": "Hamburg-Hörgensweg"
+  },
+  "DE-WD-Q23786290": {
+   "name": "Hohenbudberg Bayerwerk"
+  },
+  "DE-WD-Q19572551": {
+   "name": "Hamburg Hoheneichen"
+  },
+  "DE-WD-Q116155628": {
+   "name": "Holzhausen (Kr Siegen)"
+  },
+  "DE-WD-Q21598787": {
+   "name": "Holzhausen-Heddinghausen"
+  },
+  "DE-WD-Q16220663": {
+   "name": "Hamburg-Iserbrook"
+  },
+  "DE-WD-Q17353701": {
+   "name": "Jockgrim Bf"
+  },
+  "DE-WD-Q322276": {
+   "name": "Hamburg Jungfernstieg"
+  },
+  "DE-WD-Q18616526": {
+   "name": "Kaarster"
+  },
+  "DE-WD-Q112248150": {
+   "name": "Kirchheim (Teck) Ötlingen"
+  },
+  "DE-WD-Q19462857": {
+   "name": "Hamburg Kornweg"
+  },
+  "DE-WD-Q131632131": {
+   "name": "Hamburg Landungsbrücken"
+  },
+  "DE-WD-Q16220800": {
+   "name": "Hamburg Landwehr"
+  },
+  "DE-WD-Q6485914": {
+   "name": "Langenfeld (Rhld) Berghausen"
+  },
+  "DE-WD-Q6497964": {
+   "name": "Laufenburg (Baden) Ost"
+  },
+  "DE-WD-Q96474350": {
+   "main": true
+  },
+  "DE-WD-Q110008649": {
+   "name": "Otzberg Lengfeld"
+  },
+  "DE-WD-Q5559850": {
+   "name": "Gießen Licher Str"
+  },
+  "DE-WD-Q108447878": {
+   "name": "Altenstadt-Lindheim"
+  },
+  "DE-WD-Q47035181": {
+   "name": "Mannheim-Friedrichsfeld Süd"
+  },
+  "DE-WD-Q88877412": {
+   "name": "Marbach-Grafeneck"
+  },
+  "DE-WD-Q871431": {
+   "name": "Mellrichstadt Bf"
+  },
+  "DE-WD-Q108741902": {
+   "name": "Mering-St Afra"
+  },
+  "DE-WD-Q6859661": {
+   "name": "Millingen (b Rees)"
+  },
+  "DE-WD-Q18619271": {
+   "name": "Hamburg Mittlerer Landweg"
+  },
+  "DE-WD-Q6950539": {
+   "name": "München Siemenswerke"
+  },
+  "DE-WD-Q6950527": {
+   "name": "München St.-Martin-Straße"
+  },
+  "DE-WD-Q6950536": {
+   "name": "München-Mittersendling"
+  },
+  "DE-WD-Q41210626": {
+   "name": "München-Perlach"
+  },
+  "DE-WD-Q6950541": {
+   "name": "München-Solln"
+  },
+  "DE-WD-Q6950561": {
+   "name": "Münster (W) Zentrum Nord"
+  },
+  "DE-WD-Q18619282": {
+   "name": "Hamburg-Nettelnburg"
+  },
+  "DE-WD-Q125246809": {
+   "name": "Neuenbürg (Enz) Süd"
+  },
+  "DE-WD-Q7001885": {
+   "name": "Neukloster (Kr Stade)"
+  },
+  "DE-WD-Q21035436": {
+   "name": "Neunkirchen am Sand"
+  },
+  "DE-WD-Q116155637": {
+   "name": "Nieder Flörsheim-Dalsheim"
+  },
+  "DE-WD-Q116155645": {
+   "name": "Rodenbach (b Hanau)"
+  },
+  "DE-WD-Q116017704": {
+   "name": "Niederwinden"
+  },
+  "DE-WD-Q547567": {
+   "name": "Frankfurt (M) Konstablerwache"
+  },
+  "DE-WD-Q801277": {
+   "name": "Oberhausen-Osterfeld Süd"
+  },
+  "DE-WD-Q25929474": {
+   "main": true
+  },
+  "DE-WD-Q116018265": {
+   "name": "Reichelsheim (Wett)"
+  },
+  "DE-WD-Q16054530": {
+   "name": "Rheinzabern Bf"
+  },
+  "DE-WD-Q16220502": {
+   "name": "Hamburg-Rissen"
+  },
+  "DE-WD-Q50873339": {
+   "name": "Rodheim vor der Höhe"
+  },
+  "DE-WD-Q801373": {
+   "name": "Rosbach vor der Höhe"
+  },
+  "DE-WD-Q16220806": {
+   "name": "Hamburg-Rothenburgsort"
+  },
+  "DE-WD-Q27032238": {
+   "main": true
+  },
+  "DE-WD-Q116018683": {
+   "name": "Schlierbach (Schwalm-Eder-Kreis)"
+  },
+  "DE-WD-Q118669634": {
+   "name": "Schneeberg im Odenwald"
+  },
+  "DE-WD-Q106473539": {
+   "name": "Landsberg (L) Schule"
+  },
+  "DE-WD-Q117286182": {
+   "name": "Hesseneck Schöllenbach"
+  },
+  "DE-WD-Q99689158": {
+   "name": "Schwenningen (Bay)"
+  },
+  "DE-WD-Q85800277": {
+   "main": true
+  },
+  "DE-WD-Q114003268": {
+   "name": "Seligenstadt (Hess)"
+  },
+  "DE-WD-Q111109610": {
+   "name": "Sankt Alban"
+  },
+  "DE-WD-Q2805292": {
+   "name": "Hamburg Stadthausbrücke"
+  },
+  "DE-WD-Q16220573": {
+   "name": "Hamburg-Sülldorf"
+  },
+  "DE-WD-Q18619356": {
+   "name": "Hamburg-Tiefstack"
+  },
+  "DE-WD-Q7917951": {
+   "name": "Hamburg-Veddel"
+  },
+  "DE-WD-Q47004091": {
+   "name": "Walldorf (Hess)"
+  },
+  "DE-WD-Q108285186": {
+   "name": "Hamburg Wandsbeker Chaussee"
+  },
+  "DE-WD-Q84855024": {
+   "name": "Wasserburg (Inn) Bf"
+  },
+  "DE-WD-Q117290010": {
+   "name": "Weilbach (Unterallg)"
+  },
+  "DE-WD-Q116019532": {
+   "name": "Weilheim (Württ)"
+  },
+  "DE-WD-Q116019470": {
+   "name": "Weinsberg/Ellhofen Gewerbegebiet"
+  },
+  "DE-WD-Q99228250": {
+   "name": "OberurselWeißkirchen/Steinbach"
+  },
+  "DE-WD-Q19572665": {
+   "name": "Hamburg-Wellingsbüttel"
+  },
+  "DE-WD-Q324780": {
+   "name": "Frankfurt (M) Galluswarte"
+  },
+  "DE-WD-Q476103": {
+   "name": "Frankfurt (M) Taunusanlage"
+  },
+  "DE-WD-Q566471": {
+   "name": "Frankfurt (M) Hauptwache"
+  },
+  "DE-WD-Q3266264": {
+   "name": "Hamburg Reeperbahn"
+  },
+  "DE-WD-Q6453924": {
+   "name": "Hamburg Königstraße"
+  },
+  "DE-WD-Q10519311": {
+   "name": "Hamburg-Heimfeld"
+  },
+  "DE-WD-Q18748608": {
+   "name": "Hamburg Neuwiedenthal"
+  },
+  "DE-WD-Q16220834": {
+   "name": "Hamburg-Eidelstedt Zentrum"
+  },
+  "DE-WD-Q19601667": {
+   "name": "Hamburg-Schnelsen"
+  },
+  "DE-WD-Q19601669": {
+   "name": "Hamburg Burgwedel"
+  },
+  "DE-WD-Q19609459": {
+   "main": true
+  },
+  "DE-WD-Q19614190": {
+   "name": "Neumünster Süd AKN"
+  },
+  "DE-WD-Q108806687": {
+   "name": "Riegel am Kaiserstuhl Ort"
+  },
+  "DE-WD-Q133800093": {
+   "name": "Trossingen Stadt"
+  },
+  "DE-WD-Q123864210": {
+   "name": "Wangerooge"
+  },
+  "DE-WD-Q106989722": {
+   "name": "Jülich-Broich"
+  },
+  "DE-WD-Q106986093": {
+   "name": "Jülich-Selgersdorf"
+  },
+  "DE-WD-Q106986464": {
+   "name": "Jülich Forschungszentrum"
+  },
+  "DE-WD-Q2230101": {
+   "name": "Düren Annakirmesplatz"
+  },
+  "DE-WD-Q2513221": {
+   "name": "Düren-Lendersdorf"
+  },
+  "DE-WD-Q2281205": {
+   "name": "Düren Renkerstraße"
+  },
+  "DE-WD-Q1935699": {
+   "name": "Düren-Kuhbrücke"
+  },
+  "DE-WD-Q2956657": {
+   "name": "Niederau-Tuchmühle"
+  },
+  "DE-WD-Q106978235": {
+   "name": "Düren im Großen Tal"
+  },
+  "DE-WD-Q110278653": {
+   "name": "Auerbach (V) ob Bf"
+  },
+  "DE-WD-Q110278727": {
+   "name": "Auerbach (V) unt Bf"
+  },
+  "DE-WD-Q800534": {
+   "name": "Blankenberg (Meckl)"
+  },
+  "DE-WD-Q28119428": {
+   "name": "Calbe (Saale) Ost"
+  },
+  "DE-WD-Q30274649": {
+   "name": "Calbe (Saale) West"
+  },
+  "DE-WD-Q50300514": {
+   "main": true
+  },
+  "DE-WD-Q7418753": {
+   "name": "St Egidien"
+  },
+  "DE-WD-Q18018576": {
+   "name": "Wiesenburg (Mark)"
+  },
+  "DE-WD-Q50375129": {
+   "name": "Annaberg-Buchholz unterer Bf"
+  },
+  "DE-WD-Q110278662": {
+   "name": "Auerbach (Vogtl) Hp"
+  },
+  "DE-WD-Q45184602": {
+   "name": "Bad Saarow-Pieskow"
+  },
+  "DE-WD-Q106086519": {
+   "name": "Berlin Potsdamer Platz"
+  },
+  "DE-WD-Q110977325": {
+   "name": "Berlin Jungfernheide"
+  },
+  "DE-WD-Q801302": {
+   "main": true
+  },
+  "DE-WD-Q59892081": {
+   "name": "Dresden-Stetzsch"
+  },
+  "DE-WD-Q108784070": {
+   "name": "Falkenau (Sachs) Hp"
+  },
+  "DE-WD-Q53780169": {
+   "name": "Falkenberg (Mark)"
+  },
+  "DE-WD-Q105480580": {
+   "name": "Grüna (Sachs) Hp"
+  },
+  "DE-WD-Q110278737": {
+   "name": "Grünbach (Vogtl)"
+  },
+  "DE-WD-Q116017270": {
+   "name": "Hausen (Eichsfeld)"
+  },
+  "DE-WD-Q63146986": {
+   "name": "Heilbad Heiligenstadt"
+  },
+  "DE-WD-Q320572": {
+   "main": true
+  },
+  "DE-WD-Q111474195": {
+   "name": "Ottendorf-Okrilla Hp"
+  },
+  "DE-WD-Q28054803": {
+   "name": "Sandhagen bei Bad Doberan"
+  },
+  "DE-WD-Q116018690": {
+   "name": "Schmölln (Ol)"
+  },
+  "DE-WD-Q110527265": {
+   "name": "Schwarzenberg Hp"
+  },
+  "DE-WD-Q9334882": {
+   "main": true
+  },
+  "DE-WD-Q801425": {
+   "main": true
+  },
+  "DE-WD-Q24652564": {
+   "name": "Weimar Berkaer Bf"
+  },
+  "DE-WD-Q108798228": {
+   "name": "Weinböhla Hp"
+  },
+  "DE-WD-Q115891655": {
+   "name": "Wusterhausen (Dosse) NE"
+  },
+  "DE-WD-Q116017357": {
+   "name": "Hörschel Hp"
+  },
+  "DE-WD-Q116017300": {
+   "name": "Herleshausen Hp"
+  },
+  "DE-WD-Q121461100": {
+   "name": "Klaffenbach Hp"
+  },
+  "DE-WD-Q28742491": {
+   "name": "Mühlheim (Main) Dietesheim"
+  },
+  "DE-WD-Q2779275": {
+   "name": "Offenbach (Main) Marktplatz"
+  },
+  "DE-WD-Q2274451": {
+   "name": "Offenbach (Main) Ledermuseum"
+  },
+  "DE-WD-Q2200066": {
+   "name": "Offenbach (Main) Kaiserlei"
+  },
+  "DE-WD-Q828172": {
+   "main": true
+  },
+  "DE-WD-Q125246879": {
+   "name": "Neuenbürg (Enz) Freibad"
+  },
+  "DE-WD-Q125247085": {
+   "name": "Neuenbürg (Enz) Eyachbrücke"
+  },
+  "DE-WD-Q132891380": {
+   "name": "München Flughafen Terminal 2"
+  },
+  "DE-WD-Q49377025": {
+   "name": "Uhyst Gaststätte"
+  },
+  "DE-WD-Q108735670": {
+   "name": "Schwaigern (Württ) West"
+  },
+  "DE-WD-Q438791": {
+   "name": "Konstanz Hafen"
+  },
+  "DE-WD-Q107290515": {
+   "name": "Stockach NE"
+  },
+  "DE-WD-Q125245407": {
+   "name": "Oberderdingen-Flehingen Industrie"
+  },
+  "DE-WD-Q126894567": {
+   "name": "Heilbronn-Böckingen Berufsschulzentrum"
+  },
+  "DE-WD-Q15197387": {
+   "name": "Fredersdorf (b Berlin)"
+  },
+  "DE-WD-Q116016462": {
+   "name": "Halle Dessauer Brücke"
+  },
+  "DE-WD-Q64019676": {
+   "name": "Halle Zscherbener Straße"
+  },
+  "DE-WD-Q7622323": {
+   "name": "Strausberg-Hegermühle"
+  },
+  "DE-WD-Q107470888": {
+   "name": "Böblingen Danziger Str"
+  },
+  "DE-WD-Q88895965": {
+   "name": "Holzgerlingen Bf"
+  },
+  "DE-WD-Q131933334": {
+   "name": "Künzelsau Bf"
+  },
+  "DE-WD-Q111324573": {
+   "name": "Berlin Anhalter Bf"
+  },
+  "DE-WD-Q324336": {
+   "name": "Berlin Baumschulenweg"
+  },
+  "DE-WD-Q374018": {
+   "name": "Berlin Bellevue"
+  },
+  "DE-WD-Q829009": {
+   "name": "Berlin Betriebsbf Rummelsburg"
+  },
+  "DE-WD-Q32662318": {
+   "name": "Berlin Bornholmer Straße"
+  },
+  "DE-WD-Q439246": {
+   "name": "Berlin Greifswalder Str"
+  },
+  "DE-WD-Q111250033": {
+   "name": "Berlin Frankfurter Allee"
+  },
+  "DE-WD-Q5612896": {
+   "name": "Berlin Grünbergallee"
+  },
+  "DE-WD-Q27955427": {
+   "name": "Berlin Jannowitzbrücke"
+  },
+  "DE-WD-Q4892447": {
+   "name": "Berlin Nöldnerplatz"
+  },
+  "DE-WD-Q480249": {
+   "name": "Berlin Oranienburger Straße"
+  },
+  "DE-WD-Q111251530": {
+   "name": "Berlin Ostkreuz"
+  },
+  "DE-WD-Q2180548": {
+   "name": "Berlin Poelchaustraße"
+  },
+  "DE-WD-Q32661483": {
+   "name": "Berlin Prenzlauer Allee"
+  },
+  "DE-WD-Q111264179": {
+   "name": "Berlin Rathaus Steglitz"
+  },
+  "DE-WD-Q554382": {
+   "name": "Berlin Savignyplatz"
+  },
+  "DE-WD-Q571403": {
+   "name": "Berlin Schönhauser Allee"
+  },
+  "DE-WD-Q320263": {
+   "name": "Berlin Springpfuhl"
+  },
+  "DE-WD-Q800512": {
+   "name": "Berlin Storkower Str"
+  },
+  "DE-WD-Q800513": {
+   "name": "Berlin Sundgauer Str"
+  },
+  "DE-WD-Q559274": {
+   "name": "Berlin Treptower Park"
+  },
+  "DE-WD-Q477185": {
+   "name": "Berlin Brandenburger Tor"
+  },
+  "DE-WD-Q111252298": {
+   "name": "Berlin Warschauer Straße"
+  },
+  "DE-WD-Q110977238": {
+   "name": "Berlin Wuhletal"
+  },
+  "DE-WD-Q21776729": {
+   "name": "Berlin Yorckstraße"
+  },
+  "DE-WD-Q21776726": {
+   "name": "Berlin Yorckstraße"
+  },
+  "DE-WD-Q800491": {
+   "name": "Berlin-Stresow"
+  },
+  "DE-WD-Q4736651": {
+   "name": "Berlin-Altglienicke"
+  },
+  "DE-WD-Q4892357": {
+   "name": "Berlin-Biesdorf"
+  },
+  "DE-WD-Q800473": {
+   "name": "Berlin-Friedrichsfelde Ost"
+  },
+  "DE-WD-Q800474": {
+   "name": "Berlin-Friedrichshagen"
+  },
+  "DE-WD-Q4892435": {
+   "name": "Berlin-Hirschgarten"
+  },
+  "DE-WD-Q800478": {
+   "name": "Berlin-Kaulsdorf"
+  },
+  "DE-WD-Q800479": {
+   "name": "Berlin-Köpenick"
+  },
+  "DE-WD-Q569905": {
+   "name": "Berlin-Neukölln"
+  },
+  "DE-WD-Q637052": {
+   "name": "Berlin-Nikolassee"
+  },
+  "DE-WD-Q15192700": {
+   "name": "Berlin-Oberspree"
+  },
+  "DE-WD-Q111273850": {
+   "name": "Berlin-Pankow"
+  },
+  "DE-WD-Q4892366": {
+   "name": "Berlin-Pankow-Heinersdorf"
+  },
+  "DE-WD-Q4892371": {
+   "name": "Berlin-Spindlersfeld"
+  },
+  "DE-WD-Q572112": {
+   "name": "Berlin-Tiergarten"
+  },
+  "DE-WD-Q2784530": {
+   "name": "Berlin-Wartenberg"
+  },
+  "DE-WD-Q800494": {
+   "name": "Berlin-Wilhelmshagen"
+  },
+  "DE-WD-Q800514": {
+   "name": "Berlin-Wuhlheide"
+  },
+  "DE-WD-Q111260049": {
+   "name": "Berlin Karl-Bonhoeffer-Klinik"
+  },
+  "DE-WD-Q800505": {
+   "name": "Berlin Köllnische Heide"
+  },
+  "DE-WD-Q111263802": {
+   "name": "Berlin Hermannstraße"
+  },
+  "DE-WD-Q111263876": {
+   "name": "Berlin Innsbrucker Platz"
+  },
+  "DE-WD-Q800476": {
+   "name": "Berlin-Halensee"
+  },
+  "DE-WD-Q321266": {
+   "name": "Berlin Messe Nord/ICC"
+  },
+  "DE-WD-Q481364": {
+   "name": "Berlin Sonnenallee"
+  },
+  "DE-WD-Q800502": {
+   "name": "Berlin Heerstraße"
+  },
+  "DE-WD-Q800506": {
+   "name": "Berlin Olympiastadion"
+  },
+  "DE-WD-Q800488": {
+   "name": "Berlin-Pichelsberg"
+  },
+  "AT-WD-Q694694": {
+   "main": true
+  },
+  "IT-WD-Q800560": {
+   "name": "Bolzano/Bozen",
+   "main": true
+  },
+  "SK-WD-Q899662": {
+   "name": "Bratislava hl.st.",
+   "main": true
+  },
+  "AT-WD-Q873836": {
+   "main": true
+  },
+  "AT-WD-Q763157": {
+   "name": "Linz/Donau Hbf"
+  },
+  "CZ-WD-Q921772": {
+   "name": "Brno hl.n.",
+   "main": true
+  },
+  "CZ-WD-Q15735008": {
+   "name": "Děčín hl.n."
+  },
+  "CZ-WD-Q11798083": {
+   "name": "Olomouc hl.n."
+  },
+  "CZ-WD-Q751174": {
+   "name": "Praha hl.n.",
+   "main": true
+  },
+  "CZ-WD-Q14806970": {
+   "name": "Ústí nad Labem hl.n.",
+   "main": true
+  },
+  "DK-WD-Q2204904": {
+   "name": "Aalborg St."
+  },
+  "DK-WD-Q3283910": {
+   "name": "Kolding St."
+  },
+  "DK-WD-Q2203165": {
+   "name": "Odense St.",
+   "main": true
+  },
+  "DK-WD-Q2604259": {
+   "name": "Roskilde St."
+  },
+  "PL-WD-Q2025255": {
+   "main": true
+  },
+  "SE-WD-Q54326": {
+   "name": "Göteborg Central"
+  },
+  "SE-WD-Q11973759": {
+   "name": "Halmstad Central"
+  },
+  "SE-WD-Q575797": {
+   "name": "Malmö Central"
+  },
+  "AT-WD-Q800385": {
+   "name": "Amstetten NÖ"
+  },
+  "AT-WD-Q72808338": {
+   "name": "Hopfgarten im Brixental"
+  },
+  "NL-WD-Q259354": {
+   "main": true
+  },
+  "AT-WD-Q576448": {
+   "name": "St. Valentin"
+  },
+  "DK-WD-Q2883173": {
+   "name": "Fredericia St."
+  },
+  "DK-WD-Q4993889": {
+   "name": "Tinglev St."
+  },
+  "AT-WD-Q37918335": {
+   "name": "St. Johann im Pongau"
+  },
+  "AT-WD-Q111171399": {
+   "name": "St. Michael in Obersteiermark"
+  },
+  "AT-WD-Q111167778": {
+   "name": "Krumpendorf/Wörthersee"
+  },
+  "AT-WD-Q111167745": {
+   "name": "Velden am Wörther See"
+  },
+  "AT-WD-Q18283757": {
+   "name": "Matrei am Brenner"
+  },
+  "AT-WD-Q801093": {
+   "name": "Lienz in Osttirol"
+  },
+  "AT-WD-Q111647413": {
+   "name": "Kaltenbach-Stumm im Zillertal"
+  },
+  "AT-WD-Q72834232": {
+   "name": "Uderns im Zillertal"
+  },
+  "BE-WD-Q800588": {
+   "name": "Bruxelles-Central"
+  },
+  "BE-WD-Q800583": {
+   "name": "Bruxelles-Luxembourg"
+  },
+  "BE-WD-Q2043244": {
+   "name": "Arlon"
+  },
+  "BE-WD-Q3095735": {
+   "name": "Enghien"
+  },
+  "BE-WD-Q3096055": {
+   "name": "Braine-le-Comte"
+  },
+  "BE-WD-Q2060145": {
+   "name": "Braine-l’Alleud"
+  },
+  "BE-WD-Q2048462": {
+   "name": "Jurbise"
+  },
+  "BE-WD-Q2139525": {
+   "name": "Lessines"
+  },
+  "BE-WD-Q2393685": {
+   "name": "Waremme"
+  },
+  "BE-WD-Q800589": {
+   "name": "Bruxelles-Schuman"
+  },
+  "BE-WD-Q2953782": {
+   "name": "Nivelles"
+  },
+  "BE-WD-Q3097128": {
+   "name": "Mouscron"
+  },
+  "BE-WD-Q283437": {
+   "name": "Tournai"
+  },
+  "BE-WD-Q2187214": {
+   "name": "Huy"
+  },
+  "BE-WD-Q2201793": {
+   "name": "Bruxelles-Congrès"
+  },
+  "BE-WD-Q2173920": {
+   "name": "Liège-Carré"
+  },
+  "BE-WD-Q3096549": {
+   "name": "Glons"
+  },
+  "BE-WD-Q3096272": {
+   "name": "Comines"
+  },
+  "BE-WD-Q2651117": {
+   "name": "Papignies"
+  },
+  "BE-WD-Q2493508": {
+   "name": "Wavre"
+  },
+  "BE-WD-Q954149": {
+   "main": true
+  },
+  "BE-WD-Q739090": {
+   "name": "Watermael"
+  },
+  "BE-WD-Q1932552": {
+   "name": "Boitsfort"
+  },
+  "BE-WD-Q3096793": {
+   "name": "La Hulpe"
+  },
+  "BE-WD-Q2681097": {
+   "name": "Louvain-la-Neuve-Université"
+  },
+  "BE-WD-Q2100626": {
+   "name": "Boondaal-Boondael"
+  },
+  "BE-WD-Q739816": {
+   "name": "Liège-Saint-Lambert"
+  },
+  "BE-WD-Q749343": {
+   "name": "Vivier d’Oie"
+  },
+  "CH-WD-Q3096881": {
+   "main": true
+  },
+  "CH-WD-Q3097750": {
+   "main": true
+  },
+  "CH-WD-Q30240657": {
+   "main": true
+  },
+  "CH-WD-Q3096857": {
+   "main": true
+  },
+  "CH-WD-Q33438068": {
+   "main": true
+  },
+  "CH-WD-Q33438419": {
+   "main": true
+  },
+  "CH-WD-Q15785193": {
+   "main": true
+  },
+  "CH-WD-Q33440541": {
+   "main": true
+  },
+  "CH-WD-Q2919733": {
+   "main": true
+  },
+  "CH-WD-Q801463": {
+   "main": true
+  },
+  "CH-WD-Q3096855": {
+   "main": true
+  },
+  "CH-WD-Q8841638": {
+   "main": true
+  },
+  "CH-WD-Q3097393": {
+   "main": true
+  },
+  "CH-WD-Q569784": {
+   "main": true
+  },
+  "CH-WD-Q33446444": {
+   "main": true
+  },
+  "CH-WD-Q33446525": {
+   "main": true
+  },
+  "CH-WD-Q33446550": {
+   "main": true
+  },
+  "CH-WD-Q33446580": {
+   "main": true
+  },
+  "CH-WD-Q5845601": {
+   "name": "Aigle",
+   "main": true
+  },
+  "CH-WD-Q12174783": {
+   "main": true
+  },
+  "CH-WD-Q10951368": {
+   "main": true
+  },
+  "CH-WD-Q288651": {
+   "name": "Sion",
+   "main": true
+  },
+  "CH-WD-Q3097745": {
+   "main": true
+  },
+  "CH-WD-Q5846591": {
+   "main": true
+  },
+  "CH-WD-Q33450611": {
+   "main": true
+  },
+  "CH-WD-Q33450734": {
+   "main": true
+  },
+  "CH-WD-Q8069422": {
+   "main": true
+  },
+  "CH-WD-Q801493": {
+   "main": true
+  },
+  "CH-WD-Q33452364": {
+   "main": true
+  },
+  "CH-WD-Q15964094": {
+   "main": true
+  },
+  "CH-WD-Q16740955": {
+   "name": "Wohlen AG",
+   "main": true
+  },
+  "CH-WD-Q4916567": {
+   "name": "Birmensdorf ZH",
+   "main": true
+  },
+  "CH-WD-Q2032410": {
+   "main": true
+  },
+  "CH-WD-Q31444986": {
+   "main": true
+  },
+  "CH-WD-Q4405750": {
+   "main": true
+  },
+  "CH-WD-Q4405921": {
+   "main": true
+  },
+  "CH-WD-Q12174836": {
+   "main": true
+  },
+  "CH-WD-Q801512": {
+   "main": true
+  },
+  "CH-WD-Q2912665": {
+   "main": true
+  },
+  "CH-WD-Q5846544": {
+   "main": true
+  },
+  "CH-WD-Q801663": {
+   "main": true
+  },
+  "CH-WD-Q5846306": {
+   "main": true
+  },
+  "CH-WD-Q5847207": {
+   "name": "Schwanden GL",
+   "main": true
+  },
+  "CH-WD-Q5846603": {
+   "main": true
+  },
+  "CH-WD-Q15082377": {
+   "main": true
+  },
+  "CH-WD-Q5567247": {
+   "main": true
+  },
+  "CH-WD-Q5348085": {
+   "main": true
+  },
+  "CH-WD-Q5964939": {
+   "main": true
+  },
+  "CH-WD-Q7282749": {
+   "main": true
+  },
+  "DE-WD-Q6187971": {
+   "main": true
+  },
+  "CH-WD-Q15098423": {
+   "main": true
+  },
+  "CH-WD-Q801531": {
+   "main": true
+  },
+  "CH-WD-Q800441": {
+   "main": true
+  },
+  "CH-WD-Q801003": {
+   "main": true
+  },
+  "CH-WD-Q5847067": {
+   "main": true
+  },
+  "CH-WD-Q33462900": {
+   "main": true
+  },
+  "CH-WD-Q31453170": {
+   "main": true
+  },
+  "CH-WD-Q935212": {
+   "main": true
+  },
+  "CH-WD-Q5846439": {
+   "main": true
+  },
+  "CH-WD-Q33466716": {
+   "main": true
+  },
+  "CH-WD-Q801051": {
+   "main": true
+  },
+  "CH-WD-Q186519": {
+   "main": true
+  },
+  "CH-WD-Q800758": {
+   "main": true
+  },
+  "CH-WD-Q4736224": {
+   "main": true
+  },
+  "CH-WD-Q637435": {
+   "main": true
+  },
+  "CH-WD-Q7301357": {
+   "main": true
+  },
+  "CH-WD-Q662556": {
+   "main": true
+  },
+  "CH-WD-Q686540": {
+   "main": true
+  },
+  "CH-WD-Q13423578": {
+   "main": true
+  },
+  "CH-WD-Q4753679": {
+   "main": true
+  },
+  "CH-WD-Q801587": {
+   "main": true
+  },
+  "CH-WD-Q15964268": {
+   "main": true
+  },
+  "CH-WD-Q13416896": {
+   "main": true
+  },
+  "CH-WD-Q5695569": {
+   "main": true
+  },
+  "CH-WD-Q801492": {
+   "main": true
+  },
+  "CH-WD-Q33506261": {
+   "main": true
+  },
+  "CH-WD-Q33506377": {
+   "main": true
+  },
+  "CH-WD-Q15639347": {
+   "main": true
+  },
+  "CH-WD-Q15964071": {
+   "main": true
+  },
+  "CH-WD-Q15964147": {
+   "main": true
+  },
+  "CH-WD-Q33506866": {
+   "main": true
+  },
+  "CH-WD-Q33507507": {
+   "main": true
+  },
+  "CH-WD-Q33507623": {
+   "main": true
+  },
+  "CH-WD-Q33507635": {
+   "main": true
+  },
+  "CH-WD-Q33507697": {
+   "main": true
+  },
+  "CH-WD-Q15072301": {
+   "main": true
+  },
+  "CH-WD-Q15233436": {
+   "main": true
+  },
+  "CH-WD-Q5643489": {
+   "main": true
+  },
+  "CH-WD-Q5846371": {
+   "main": true
+  },
+  "CH-WD-Q33509628": {
+   "main": true
+  },
+  "CH-WD-Q15964172": {
+   "main": true
+  },
+  "CH-WD-Q4967053": {
+   "main": true
+  },
+  "CH-WD-Q5544215": {
+   "main": true
+  },
+  "CH-WD-Q4981938": {
+   "main": true
+  },
+  "CH-WD-Q5565002": {
+   "main": true
+  },
+  "CH-WD-Q7396779": {
+   "main": true
+  },
+  "CH-WD-Q4735626": {
+   "main": true
+  },
+  "CH-WD-Q7600185": {
+   "main": true
+  },
+  "CH-WD-Q382743": {
+   "main": true
+  },
+  "CH-WD-Q15964069": {
+   "main": true
+  },
+  "CH-WD-Q5612288": {
+   "main": true
+  },
+  "CH-WD-Q6441284": {
+   "main": true
+  },
+  "CH-WD-Q5242109": {
+   "main": true
+  },
+  "CH-WD-Q800945": {
+   "main": true
+  },
+  "CH-WD-Q7799482": {
+   "main": true
+  },
+  "CH-WD-Q7800986": {
+   "main": true
+  },
+  "CH-WD-Q3969608": {
+   "main": true
+  },
+  "CH-WD-Q4891755": {
+   "main": true
+  },
+  "CH-WD-Q7409226": {
+   "main": true
+  },
+  "CH-WD-Q5057816": {
+   "main": true
+  },
+  "CH-WD-Q7228365": {
+   "main": true
+  },
+  "CH-WD-Q8075325": {
+   "main": true
+  },
+  "CH-WD-Q10640057": {
+   "main": true
+  },
+  "CH-WD-Q360749": {
+   "main": true
+  },
+  "CH-WD-Q15964098": {
+   "name": "Buchs SG",
+   "main": true
+  },
+  "CH-WD-Q15964105": {
+   "main": true
+  },
+  "CH-WD-Q15964275": {
+   "main": true
+  },
+  "CH-WD-Q33449805": {
+   "name": "Le Châtelard-Frontière"
+  },
+  "CH-WD-Q3970088": {
+   "main": true
+  },
+  "CH-WD-Q3096391": {
+   "main": true
+  },
+  "CH-WD-Q2384426": {
+   "main": true
+  },
+  "CH-WD-Q33447690": {
+   "main": true
+  },
+  "CH-WD-Q5447300": {
+   "main": true
+  },
+  "CH-WD-Q15964257": {
+   "name": "Schönenwerd SO",
+   "main": true
+  },
+  "CH-WD-Q801379": {
+   "main": true
+  },
+  "CH-WD-Q684298": {
+   "main": true
+  },
+  "CH-WD-Q4753704": {
+   "main": true
+  },
+  "CH-WD-Q801035": {
+   "main": true
+  },
+  "CH-WD-Q15964076": {
+   "main": true
+  },
+  "CH-WD-Q6950575": {
+   "name": "Mürren BLM",
+   "main": true
+  },
+  "CH-WD-Q5609423": {
+   "main": true
+  },
+  "CH-WD-Q5282157": {
+   "main": true
+  },
+  "CH-WD-Q605247": {
+   "main": true
+  },
+  "CH-WD-Q801563": {
+   "main": true
+  },
+  "CH-WD-Q1278888": {
+   "main": true
+  },
+  "CH-WD-Q672006": {
+   "main": true
+  },
+  "CZ-WD-Q1981595": {
+   "name": "Plzeň hl.n.",
+   "main": true
+  },
+  "CZ-WD-Q617791": {
+   "name": "Pardubice hl.n."
+  },
+  "DK-WD-Q12301041": {
+   "name": "Alken St."
+  },
+  "DK-WD-Q12302078": {
+   "name": "Arden St."
+  },
+  "DK-WD-Q12302494": {
+   "name": "Aulum St."
+  },
+  "DK-WD-Q12303026": {
+   "name": "Bedsted Thy St."
+  },
+  "DK-WD-Q12303702": {
+   "name": "Bjerringbro St."
+  },
+  "DK-WD-Q12304121": {
+   "name": "Bording St."
+  },
+  "DK-WD-Q12304864": {
+   "name": "Børkop St."
+  },
+  "DK-WD-Q12304194": {
+   "name": "Borris St."
+  },
+  "DK-WD-Q12304203": {
+   "name": "Borup St."
+  },
+  "DK-WD-Q2143960": {
+   "name": "Bramming St."
+  },
+  "DK-WD-Q12304298": {
+   "name": "Bred St."
+  },
+  "DK-WD-Q12304305": {
+   "name": "Bredebro St."
+  },
+  "DK-WD-Q12304336": {
+   "name": "Brejning St."
+  },
+  "DK-WD-Q12304567": {
+   "name": "Brønderslev St."
+  },
+  "DK-WD-Q12304574": {
+   "name": "Brøns St."
+  },
+  "DK-WD-Q12304583": {
+   "name": "Brørup St."
+  },
+  "DK-WD-Q12304647": {
+   "name": "Bur St."
+  },
+  "DK-WD-Q12309183": {
+   "name": "Døstrup St."
+  },
+  "DK-WD-Q12309587": {
+   "name": "Ejby St."
+  },
+  "DK-WD-Q12310133": {
+   "name": "Engesvang St."
+  },
+  "DK-WD-Q2299947": {
+   "name": "Frederikshavn St."
+  },
+  "DK-WD-Q12313084": {
+   "name": "Fruens Bøge St."
+  },
+  "DK-WD-Q12313592": {
+   "name": "Gelsted St."
+  },
+  "DK-WD-Q9268439": {
+   "name": "Give St."
+  },
+  "DK-WD-Q12314061": {
+   "name": "Glumsø St."
+  },
+  "DK-WD-Q12314807": {
+   "name": "Gørding St."
+  },
+  "DK-WD-Q12314436": {
+   "name": "Gråsten St."
+  },
+  "DK-WD-Q12314245": {
+   "name": "Gredstedbro St."
+  },
+  "DK-WD-Q12314577": {
+   "name": "Guldager St."
+  },
+  "DK-WD-Q12314975": {
+   "name": "Hadsten St."
+  },
+  "DK-WD-Q12315135": {
+   "name": "Hammerum St."
+  },
+  "DK-WD-Q12315783": {
+   "name": "Haslev St."
+  },
+  "DK-WD-Q12315917": {
+   "name": "Hee St."
+  },
+  "DK-WD-Q12316551": {
+   "name": "Herfølge St."
+  },
+  "DK-WD-Q12316812": {
+   "name": "Hinnerup St."
+  },
+  "DK-WD-Q12316853": {
+   "name": "Hjallese St."
+  },
+  "DK-WD-Q12316893": {
+   "name": "Hjerm St."
+  },
+  "DK-WD-Q4663239": {
+   "name": "Hjørring St."
+  },
+  "DK-WD-Q2319139": {
+   "name": "Hobro St."
+  },
+  "DK-WD-Q12317748": {
+   "name": "Højby Fyn St."
+  },
+  "DK-WD-Q12317793": {
+   "name": "Højslev St."
+  },
+  "DK-WD-Q1965551": {
+   "name": "Holbæk St."
+  },
+  "DK-WD-Q12317118": {
+   "name": "Holme-Olstrup St."
+  },
+  "DK-WD-Q9293367": {
+   "name": "Holmstrup St."
+  },
+  "DK-WD-Q12317158": {
+   "name": "Holsted St."
+  },
+  "DK-WD-Q12317822": {
+   "name": "Hørdum St."
+  },
+  "DK-WD-Q12317425": {
+   "name": "Humlebæk St."
+  },
+  "DK-WD-Q12317437": {
+   "name": "Humlum St."
+  },
+  "DK-WD-Q12317477": {
+   "name": "Hurup Thy St."
+  },
+  "DK-WD-Q12317518": {
+   "name": "Hvalsø St."
+  },
+  "DK-WD-Q12317541": {
+   "name": "Hvidbjerg St."
+  },
+  "DK-WD-Q12317558": {
+   "name": "Hviding St."
+  },
+  "DK-WD-Q12318120": {
+   "name": "Ikast St."
+  },
+  "DK-WD-Q12319194": {
+   "name": "Jelling St."
+  },
+  "DK-WD-Q12320633": {
+   "name": "Jyderup St."
+  },
+  "DK-WD-Q3048656": {
+   "name": "Kalundborg St."
+  },
+  "DK-WD-Q12321605": {
+   "name": "Kauslunde St."
+  },
+  "DK-WD-Q12321759": {
+   "name": "Kibæk St."
+  },
+  "DK-WD-Q3905843": {
+   "name": "Klampenborg St."
+  },
+  "DK-WD-Q12322167": {
+   "name": "Kliplev St."
+  },
+  "DK-WD-Q12322230": {
+   "name": "Knabstrup St."
+  },
+  "DK-WD-Q801030": {
+   "name": "Korsør St."
+  },
+  "DK-WD-Q12323263": {
+   "name": "Kværndrup St."
+  },
+  "DK-WD-Q12323244": {
+   "name": "Kvissel St."
+  },
+  "DK-WD-Q12324089": {
+   "name": "Laven St."
+  },
+  "DK-WD-Q12324210": {
+   "name": "Lejre St."
+  },
+  "DK-WD-Q12324227": {
+   "name": "Lem St."
+  },
+  "DK-WD-Q12325108": {
+   "name": "Lundby St."
+  },
+  "DK-WD-Q12325273": {
+   "name": "Lyngs St."
+  },
+  "DK-WD-Q616388": {
+   "name": "Ørestad St."
+  },
+  "DK-WD-Q12328143": {
+   "name": "Mørkøv St."
+  },
+  "DK-WD-Q12329072": {
+   "name": "Nivå St."
+  },
+  "DK-WD-Q12329636": {
+   "name": "Nørre Alslev St."
+  },
+  "DK-WD-Q2460064": {
+   "name": "Nyborg St."
+  },
+  "DK-WD-Q12329840": {
+   "name": "Oddesund Nord St."
+  },
+  "DK-WD-Q12341993": {
+   "name": "Ølgod St."
+  },
+  "DK-WD-Q12331222": {
+   "name": "Pederstrup St."
+  },
+  "DK-WD-Q3915966": {
+   "name": "Randers St."
+  },
+  "DK-WD-Q12333144": {
+   "name": "Regstrup St."
+  },
+  "DK-WD-Q12333164": {
+   "name": "Rejsby St."
+  },
+  "DK-WD-Q9310209": {
+   "name": "Ribe St."
+  },
+  "DK-WD-Q12333396": {
+   "name": "Ribe Nørremark St."
+  },
+  "DK-WD-Q2005410": {
+   "name": "Ringe St."
+  },
+  "DK-WD-Q1936150": {
+   "name": "Ringkøbing St."
+  },
+  "DK-WD-Q4986933": {
+   "name": "Rødekro St."
+  },
+  "DK-WD-Q2490785": {
+   "name": "Rødkærsbro St."
+  },
+  "DK-WD-Q12333893": {
+   "name": "Rudme St."
+  },
+  "DK-WD-Q7379866": {
+   "name": "Rungsted Kyst St."
+  },
+  "DK-WD-Q12334859": {
+   "name": "Sejstrup St."
+  },
+  "DK-WD-Q12335206": {
+   "name": "Sig St."
+  },
+  "DK-WD-Q979413": {
+   "name": "Silkeborg St."
+  },
+  "DK-WD-Q12335391": {
+   "name": "Sindal St."
+  },
+  "DK-WD-Q12335469": {
+   "name": "Sjørring St."
+  },
+  "DK-WD-Q12335950": {
+   "name": "Skærbæk St."
+  },
+  "DK-WD-Q12335509": {
+   "name": "Skalbjerg St."
+  },
+  "DK-WD-Q2093914": {
+   "name": "Skive St."
+  },
+  "DK-WD-Q12335738": {
+   "name": "Skodsborg St."
+  },
+  "DK-WD-Q12335980": {
+   "name": "Skørping St."
+  },
+  "DK-WD-Q801448": {
+   "name": "Slagelse St."
+  },
+  "DK-WD-Q12336198": {
+   "name": "Snedsted St."
+  },
+  "DK-WD-Q2194233": {
+   "name": "Sønderborg St."
+  },
+  "DK-WD-Q2541354": {
+   "name": "Sorø St."
+  },
+  "DK-WD-Q12337138": {
+   "name": "Stenstrup St."
+  },
+  "DK-WD-Q12337139": {
+   "name": "Stenstrup Syd St."
+  },
+  "DK-WD-Q12337319": {
+   "name": "Stoholm St."
+  },
+  "DK-WD-Q12337866": {
+   "name": "Svebølle St."
+  },
+  "DK-WD-Q12337867": {
+   "name": "Svejbæk St."
+  },
+  "DK-WD-Q632119": {
+   "name": "Svendborg St."
+  },
+  "DK-WD-Q12338811": {
+   "name": "Tarm St."
+  },
+  "DK-WD-Q4858220": {
+   "name": "Taulov St."
+  },
+  "DK-WD-Q4993900": {
+   "name": "Thisted St."
+  },
+  "DK-WD-Q2294306": {
+   "name": "Thyregod St."
+  },
+  "DK-WD-Q15280896": {
+   "name": "Tim St."
+  },
+  "DK-WD-Q12339451": {
+   "name": "Tistrup St."
+  },
+  "DK-WD-Q15280895": {
+   "name": "Tjæreborg St."
+  },
+  "DK-WD-Q2393517": {
+   "name": "Tølløse St."
+  },
+  "DK-WD-Q12343235": {
+   "name": "Tolne St."
+  },
+  "DK-WD-Q673732": {
+   "name": "Tommerup St."
+  },
+  "DK-WD-Q12340011": {
+   "name": "Tønder St."
+  },
+  "DK-WD-Q4855782": {
+   "name": "Troldhede St."
+  },
+  "DK-WD-Q12339881": {
+   "name": "Tureby St."
+  },
+  "DK-WD-Q12343533": {
+   "name": "Uglev St."
+  },
+  "DK-WD-Q12343538": {
+   "name": "Ulfborg St."
+  },
+  "DK-WD-Q12340217": {
+   "name": "Ulstrup St."
+  },
+  "DK-WD-Q1823112": {
+   "name": "Vamdrup St."
+  },
+  "DK-WD-Q2258344": {
+   "name": "Varde St."
+  },
+  "DK-WD-Q2301970": {
+   "name": "Vedbæk St."
+  },
+  "DK-WD-Q2112838": {
+   "name": "Vejen St."
+  },
+  "DK-WD-Q1934441": {
+   "name": "Vemb St."
+  },
+  "DK-WD-Q2599562": {
+   "name": "Viborg St."
+  },
+  "DK-WD-Q12341006": {
+   "name": "Vildbjerg St."
+  },
+  "DK-WD-Q12343999": {
+   "name": "Vinderup St."
+  },
+  "DK-WD-Q15280891": {
+   "name": "Visby St."
+  },
+  "DK-WD-Q9369061": {
+   "name": "Vojens St."
+  },
+  "DK-WD-Q12341693": {
+   "name": "Ydby St."
+  },
+  "DK-WD-Q12303533": {
+   "name": "Birk Centerpark St."
+  },
+  "DK-WD-Q1924055": {
+   "name": "Tårnby St."
+  },
+  "DK-WD-Q12316628": {
+   "name": "Herning Messecenter St."
+  },
+  "DK-WD-Q4993887": {
+   "name": "Esbjerg St."
+  },
+  "DK-WD-Q2391064": {
+   "name": "Herning St.",
+   "main": true
+  },
+  "DK-WD-Q3505023": {
+   "name": "Høje Taastrup St."
+  },
+  "DK-WD-Q2148628": {
+   "name": "Holstebro St."
+  },
+  "DK-WD-Q613455": {
+   "name": "Horsens St."
+  },
+  "DK-WD-Q2410874": {
+   "name": "Langå St."
+  },
+  "DK-WD-Q2303504": {
+   "name": "Middelfart St."
+  },
+  "DK-WD-Q2193214": {
+   "name": "Næstved St."
+  },
+  "DK-WD-Q2227551": {
+   "name": "Nykøbing Falster St.",
+   "main": true
+  },
+  "DK-WD-Q1965072": {
+   "name": "Padborg St."
+  },
+  "DK-WD-Q2803296": {
+   "name": "Skjern St."
+  },
+  "DK-WD-Q593600": {
+   "name": "Vordingborg St."
+  },
+  "DK-WD-Q2162602": {
+   "name": "Helsingør St."
+  },
+  "DK-WD-Q2571198": {
+   "name": "Lunderskov St."
+  },
+  "DK-WD-Q2879428": {
+   "name": "Ringsted St."
+  },
+  "DK-WD-Q2197123": {
+   "name": "Skanderborg St."
+  },
+  "DK-WD-Q2010673": {
+   "name": "Vejle St."
+  },
+  "DK-WD-Q635929": {
+   "name": "Østerport St."
+  },
+  "HU-WD-Q854118": {
+   "name": "Miskolc Tiszai pu"
+  },
+  "IT-WD-Q3971120": {
+   "main": true
+  },
+  "IT-WD-Q260886": {
+   "main": true
+  },
+  "IT-WD-Q3969119": {
+   "name": "Bressanone/Brixen"
+  },
+  "IT-WD-Q3969127": {
+   "name": "Brunico/Bruneck"
+  },
+  "IT-WD-Q373503": {
+   "name": "Brennero/Brenner"
+  },
+  "IT-WD-Q3970087": {
+   "name": "Merano/Meran"
+  },
+  "IT-WD-Q3970782": {
+   "name": "San Candido/Innichen"
+  },
+  "IT-WD-Q16609207": {
+   "name": "Fortezza/Franzensfeste"
+  },
+  "LU-WD-Q2680903": {
+   "name": "Ettelbruck"
+  },
+  "LU-WD-Q2542828": {
+   "name": "Clervaux"
+  },
+  "LU-WD-Q801581": {
+   "name": "Wasserbillig"
+  },
+  "LU-WD-Q2533716": {
+   "name": "Bettembourg"
+  },
+  "LU-WD-Q2484377": {
+   "name": "Esch-sur-Alzette"
+  },
+  "NL-WD-Q800656": {
+   "name": "Den Haag Laan van Nieuw Oost Indie"
+  },
+  "NL-WD-Q801072": {
+   "main": true
+  },
+  "NL-WD-Q4540597": {
+   "name": "’t Harde"
+  },
+  "NL-WD-Q1966697": {
+   "name": "Nieuwerkerk aan den IJssel"
+  },
+  "SE-WD-Q54315": {
+   "name": "Stockholm Central"
+  },
+  "SE-WD-Q3375660": {
+   "name": "Hässleholm Central"
+  },
+  "SE-WD-Q3359812": {
+   "name": "Norrköping Central"
+  },
+  "SE-WD-Q3270957": {
+   "name": "Linköping Central"
+  },
+  "SE-WD-Q11992879": {
+   "name": "Nässjö Central"
+  },
+  "SE-WD-Q12321415": {
+   "name": "Karlskrona Central"
+  },
+  "SE-WD-Q2522177": {
+   "name": "Uppsala Central"
+  },
+  "SE-WD-Q99463064": {
+   "main": true
+  },
+  "SE-WD-Q766707": {
+   "name": "Lund Central"
+  },
+  "IT-WD-Q3968877": {
+   "main": true
+  },
+  "IT-WD-Q1093710": {
+   "main": true
+  },
+  "IT-WD-Q29391096": {
+   "name": "Barberino di Val d’Elsa"
+  },
+  "IT-WD-Q16609070": {
+   "name": "Colle Isarco/Gossensass"
+  },
+  "IT-WD-Q3969068": {
+   "name": "Bolzano Sud/Bozen Süd"
+  },
+  "IT-WD-Q3969408": {
+   "name": "Chiusa/Klausen"
+  },
+  "IT-WD-Q3969417": {
+   "main": true
+  },
+  "IT-WD-Q3969324": {
+   "name": "Castiglione del Lago"
+  },
+  "IT-WD-Q3969180": {
+   "name": "Campo di Trens/Freienfeld"
+  },
+  "IT-WD-Q790420": {
+   "main": true
+  },
+  "IT-WD-Q3969300": {
+   "name": "Casteldarne/Ehrenburg"
+  },
+  "IT-WD-Q751119": {
+   "main": true
+  },
+  "IT-WD-Q3969976": {
+   "main": true
+  },
+  "IT-WD-Q3969534": {
+   "name": "Dobbiaco/Toblach"
+  },
+  "IT-WD-Q17146418": {
+   "name": "Ponte d’Adige/Sigmundskron"
+  },
+  "IT-WD-Q3970341": {
+   "main": true
+  },
+  "IT-WD-Q3970451": {
+   "main": true
+  },
+  "IT-WD-Q16609527": {
+   "name": "Ora/Auer"
+  },
+  "IT-WD-Q29917581": {
+   "served": true
+  },
+  "IT-WD-Q801315": {
+   "main": true
+  },
+  "IT-WD-Q18510407": {
+   "name": "Frasso Telesino-Dugenta"
+  },
+  "IT-WD-Q3969892": {
+   "name": "La Rustica Uir"
+  },
+  "IT-WD-Q3970198": {
+   "main": true
+  },
+  "IT-WD-Q16609328": {
+   "name": "Lana-Postal/Lana-Burgstall"
+  },
+  "IT-WD-Q3970527": {
+   "name": "Ponte Gardena/Waidbruck"
+  },
+  "IT-WD-Q3970014": {
+   "name": "Magre-Cortaccia/Margreid-Kurtatsch"
+  },
+  "IT-WD-Q3969913": {
+   "main": true
+  },
+  "IT-WD-Q3970613": {
+   "main": true
+  },
+  "IT-WD-Q16609413": {
+   "name": "Merano-Maia Bassa/Meran-Untermais"
+  },
+  "IT-WD-Q3970096": {
+   "main": true
+  },
+  "IT-WD-Q3968804": {
+   "name": "L’Aquila"
+  },
+  "IT-WD-Q3969807": {
+   "main": true
+  },
+  "IT-WD-Q3969588": {
+   "name": "Palermo Imperatore Federico"
+  },
+  "IT-WD-Q16609157": {
+   "name": "Egna-Termeno/Neumarkt-Tramin"
+  },
+  "IT-WD-Q3969628": {
+   "name": "Roma Fiumicino Aeroporto"
+  },
+  "IT-WD-Q3969725": {
+   "name": "Palermo Giachery"
+  },
+  "IT-WD-Q3969732": {
+   "name": "Gioiosa Marea"
+  },
+  "IT-WD-Q849256": {
+   "main": true
+  },
+  "IT-WD-Q47485841": {
+   "name": "Grotte San Stefano"
+  },
+  "IT-WD-Q1115937": {
+   "main": true
+  },
+  "IT-WD-Q3969377": {
+   "main": true
+  },
+  "IT-WD-Q16609780": {
+   "name": "Salorno/Salurn"
+  },
+  "IT-WD-Q3971243": {
+   "name": "Vandoies/Vintl"
+  },
+  "IT-WD-Q16610079": {
+   "name": "Vipiteno/Sterzing"
+  },
+  "IT-WD-Q3970021": {
+   "main": true
+  },
+  "IT-WD-Q1604991": {
+   "main": true
+  },
+  "IT-WD-Q3968887": {
+   "name": "Appiano Proba Petronia"
+  },
+  "IT-WD-Q16609242": {
+   "name": "Gargazzone/Gargazon"
+  },
+  "IT-WD-Q3970460": {
+   "name": "Pian del Mugnone"
+  },
+  "IT-WD-Q3971197": {
+   "main": true
+  },
+  "IT-WD-Q801532": {
+   "main": true
+  },
+  "IT-WD-Q3970998": {
+   "name": "Sicignano degli Alburni"
+  },
+  "IT-WD-Q24938742": {
+   "name": "Ciardes/Tschars"
+  },
+  "IT-WD-Q24938730": {
+   "name": "Rablà/Rabland"
+  },
+  "IT-WD-Q3968835": {
+   "main": true
+  },
+  "IT-WD-Q3969727": {
+   "name": "Giarre-Riposto"
+  },
+  "IT-WD-Q3969600": {
+   "name": "Palermo Fiera"
+  },
+  "IT-WD-Q3970215": {
+   "name": "Napoli Montesanto"
+  },
+  "IT-WD-Q3970706": {
+   "name": "Roma San Filippo Neri"
+  },
+  "IT-WD-Q3969124": {
+   "name": "Bronzolo/Branzoll"
+  },
+  "IT-WD-Q3969904": {
+   "name": "Lagundo/Algund"
+  },
+  "IT-WD-Q16609902": {
+   "name": "Settequerce/Siebeneich"
+  },
+  "IT-WD-Q16610076": {
+   "name": "Vilpiano-Nalles/Vilpian-Nals"
+  },
+  "IT-WD-Q3969297": {
+   "name": "Castel Bolognese- Riolo Terme"
+  },
+  "IT-WD-Q3970625": {
+   "name": "Quiliano-Vado Ligure"
+  },
+  "IT-WD-Q3970491": {
+   "name": "Piombino Marittima"
+  },
+  "IT-WD-Q3969899": {
+   "main": true
+  },
+  "IT-WD-Q603047": {
+   "name": "Rho-Fiera Milano"
+  },
+  "IT-WD-Q20010150": {
+   "name": "Barco F.C."
+  },
+  "IT-WD-Q674176": {
+   "main": true
+  },
+  "IT-WD-Q15207948": {
+   "name": "Celle Ligure"
+  },
+  "IT-WD-Q3969179": {
+   "name": "Campo di Giove Monte Maiella"
+  },
+  "IT-WD-Q26907424": {
+   "name": "Campagnalupia-Camponogara"
+  },
+  "IT-WD-Q3970534": {
+   "name": "Pizzighettone-Ponte d’Adda"
+  },
+  "IT-WD-Q16609437": {
+   "name": "Monguelfo-Casies Welsberg-Gsies"
+  },
+  "IT-WD-Q119499632": {
+   "name": "Lucignano-Marciano-Pozzo"
+  },
+  "IT-WD-Q1109480": {
+   "main": true
+  },
+  "IT-WD-Q3969895": {
+   "name": "La Storta-Formello"
+  },
+  "IT-WD-Q28872074": {
+   "name": "Gairo-Taquisara"
+  },
+  "IT-WD-Q16608718": {
+   "main": true
+  },
+  "IT-WD-Q28697235": {
+   "name": "Gesico-Seurgus"
+  },
+  "IT-WD-Q3970589": {
+   "main": true
+  },
+  "IT-WD-Q3970508": {
+   "name": "Pizzighettone Gera"
+  },
+  "IT-WD-Q3969356": {
+   "name": "Cavaria-Oggiona-Ierago"
+  },
+  "IT-WD-Q1116109": {
+   "name": "Reggio di Calabria Santa Caterina"
+  },
+  "IT-WD-Q28505018": {
+   "name": "Barrali Pimentei"
+  },
+  "IT-WD-Q3970665": {
+   "name": "Rignano Sull’Arno-Reggello"
+  },
+  "IT-WD-Q16610011": {
+   "name": "Valdaora-Anterselva Olang-Antholz"
+  },
+  "IT-WD-Q20009340": {
+   "name": "San Bernardino di Novellara"
+  },
+  "IT-WD-Q16609950": {
+   "name": "Terlano-Andriano Terlan-Andrian"
+  },
+  "IT-WD-Q27981979": {
+   "name": "Tavernelle d’Emilia"
+  },
+  "IT-WD-Q3969089": {
+   "main": true
+  },
+  "IT-WD-Q16610061": {
+   "name": "Villabassa-Braies Niederdorf-Prags"
+  },
+  "IT-WD-Q3969105": {
+   "name": "Bottenicco Zona Industriale"
+  },
+  "IT-WD-Q18785612": {
+   "name": "Reggio Emilia Santa Croce"
+  },
+  "IT-WD-Q23706033": {
+   "name": "Reggio Emilia Santo Stefano"
+  },
+  "IT-WD-Q20009455": {
+   "name": "San Stefano Belbo"
+  },
+  "IT-WD-Q20009825": {
+   "name": "San Stefano di Camastra-Mistretta"
+  },
+  "IT-WD-Q16268779": {
+   "name": "Bazzano (Emilia-Romagna)"
+  },
+  "IT-WD-Q3971037": {
+   "name": "Spondigna-Prato/Spondinig-Prad"
+  },
+  "IT-WD-Q22692924": {
+   "name": "Malles Venosta Mals",
+   "main": true
+  },
+  "IT-WD-Q3971253": {
+   "name": "Venaria Reale Reggia"
+  },
+  "IT-WD-Q3969269": {
+   "name": "Torino Aeroporto di Caselle"
+  },
+  "IT-WD-Q22262552": {
+   "name": "Salassa-San Ponso"
+  },
+  "IT-WD-Q3968982": {
+   "name": "Bari Mungivacca"
+  },
+  "IT-WD-Q86661862": {
+   "main": true
+  },
+  "IT-WD-Q16609773": {
+   "name": "Salice-Veglie"
+  },
+  "IT-WD-Q16609800": {
+   "name": "San Lorenzo / St. Lorenzen"
+  },
+  "IT-WD-Q3969907": {
+   "name": "Laives Leifers"
+  },
+  "IT-WD-Q119643551": {
+   "name": "Porrena-Strada-Montemignaio"
+  },
+  "IT-WD-Q24940640": {
+   "name": "Arpaia Airola-Sant’Agata dei Goti"
+  },
+  "IT-WD-Q801188": {
+   "name": "Milano Porta Romana"
+  },
+  "IT-WD-Q3969536": {
+   "name": "Dolianova-Serdiana"
+  },
+  "IT-WD-Q108098848": {
+   "name": "Fratta Todina-Montecastello Vibio"
+  },
+  "IT-WD-Q124258964": {
+   "name": "Papiano-Castello delle Forme"
+  },
+  "IT-WD-Q22262557": {
+   "name": "Favria-Oglianico"
+  },
+  "IT-WD-Q1155591": {
+   "name": "Reggio Emilia AV Mediopadana"
+  },
+  "IT-WD-Q16609580": {
+   "name": "Perca/Percha"
+  },
+  "FR-WD-Q3095744": {
+   "name": "La Chapelle Erdre Active"
+  },
+  "AT-WD-Q697300": {
+   "main": true
+  },
+  "ES-WD-Q801660": {
+   "main": true
+  },
+  "CZ-WD-Q1453777": {
+   "name": "Praha Masarykovo n."
+  },
+  "IT-WD-Q19702579": {
+   "name": "San Giovanni (Novellara)"
+  },
+  "IT-WD-Q28776877": {
+   "name": "Reggio Stadio Gigli"
+  },
+  "IT-WD-Q22662858": {
+   "name": "Tel Toell"
+  },
+  "IT-WD-Q16608866": {
+   "name": "Brunico Nord/Bruneck Nord"
+  },
+  "IT-WD-Q16609981": {
+   "name": "Salerno Torrione"
+  },
+  "IT-WD-Q16609571": {
+   "name": "Salerno Pastena"
+  },
+  "IT-WD-Q16609416": {
+   "name": "Salerno Mercatello-Mariconda"
+  },
+  "IT-WD-Q16608752": {
+   "name": "Salerno Arbostella"
+  },
+  "IT-WD-Q16608755": {
+   "name": "Salerno Stadio Arechi-San Leonardo"
+  },
+  "IT-WD-Q18785623": {
+   "name": "Versciaco Elmo/Vierschach Helm"
+  },
+  "LU-WD-Q2298354": {
+   "name": "Wilwerwiltz"
+  },
+  "LU-WD-Q3067835": {
+   "name": "Drauffelt"
+  },
+  "LU-WD-Q2299753": {
+   "name": "Bertrange-Strassen"
+  },
+  "BE-WD-Q3033646": {
+   "name": "Germoir"
+  },
+  "BE-WD-Q2314359": {
+   "name": "Tour et Taxis"
+  },
+  "BE-WD-Q2294676": {
+   "name": "Jambes-Est"
+  },
+  "BE-WD-Q2687284": {
+   "name": "Erquelinnes-Village"
+  },
+  "BE-WD-Q3006672": {
+   "name": "Sint-Gillis-Dendermonde"
+  },
+  "LU-WD-Q3095913": {
+   "name": "Bascharage-Sanem"
+  },
+  "LU-WD-Q3095966": {
+   "name": "Berchem"
+  },
+  "LU-WD-Q4884846": {
+   "name": "Belval-Rédange"
+  },
+  "LU-WD-Q4884852": {
+   "name": "Belvaux-Soleuvre"
+  },
+  "LU-WD-Q2147597": {
+   "name": "Betzdorf"
+  },
+  "LU-WD-Q2042597": {
+   "name": "Cents-Hamm"
+  },
+  "LU-WD-Q2550691": {
+   "name": "Colmar-Berg"
+  },
+  "LU-WD-Q2131747": {
+   "name": "Cruchten"
+  },
+  "LU-WD-Q3096376": {
+   "name": "Dippach-Reckange"
+  },
+  "LU-WD-Q2241478": {
+   "name": "Dommeldange"
+  },
+  "LU-WD-Q582615": {
+   "name": "Dudelange-Burange"
+  },
+  "LU-WD-Q2134921": {
+   "name": "Dudelange-Centre"
+  },
+  "LU-WD-Q1899959": {
+   "name": "Dudelange-Usines"
+  },
+  "LU-WD-Q2009897": {
+   "name": "Goebelsmühle"
+  },
+  "LU-WD-Q2609517": {
+   "name": "Heisdorf"
+  },
+  "LU-WD-Q3079945": {
+   "name": "Hollerich"
+  },
+  "LU-WD-Q2600448": {
+   "name": "Kayl"
+  },
+  "LU-WD-Q3096880": {
+   "name": "Leudelange"
+  },
+  "LU-WD-Q2335272": {
+   "name": "Lintgen"
+  },
+  "LU-WD-Q2236555": {
+   "name": "Lorentzweiler"
+  },
+  "LU-WD-Q2322636": {
+   "name": "Mertert"
+  },
+  "LU-WD-Q2912368": {
+   "name": "Michelau"
+  },
+  "LU-WD-Q430254": {
+   "name": "Munsbach"
+  },
+  "LU-WD-Q7031139": {
+   "name": "Niederkorn"
+  },
+  "LU-WD-Q2455195": {
+   "name": "Noertzange"
+  },
+  "LU-WD-Q2649913": {
+   "name": "Oetrange"
+  },
+  "LU-WD-Q3079960": {
+   "name": "Roodt"
+  },
+  "LU-WD-Q2063434": {
+   "name": "Rumelange"
+  },
+  "LU-WD-Q2900883": {
+   "name": "Schifflange"
+  },
+  "LU-WD-Q3097712": {
+   "name": "Schouweiler"
+  },
+  "LU-WD-Q2581507": {
+   "name": "Tétange"
+  },
+  "LU-WD-Q2351570": {
+   "name": "Walferdange"
+  },
+  "NL-WD-Q511637": {
+   "name": "Houthem-St Gerlach"
+  },
+  "ES-WD-Q8779210": {
+   "name": "A Alberguería-Prado"
+  },
+  "ES-WD-Q8779813": {
+   "name": "A Friela-Maside"
+  },
+  "ES-WD-Q8841547": {
+   "name": "A Pobra do Brollón"
+  },
+  "ES-WD-Q5845610": {
+   "name": "Alar del Rey-San Quirce"
+  },
+  "ES-WD-Q8779222": {
+   "name": "Alcalá de Xivert"
+  },
+  "ES-WD-Q10947314": {
+   "name": "Alcoi"
+  },
+  "ES-WD-Q5845636": {
+   "name": "Aldaia"
+  },
+  "ES-WD-Q5845638": {
+   "name": "Alfafar-Benetusser"
+  },
+  "ES-WD-Q5845680": {
+   "name": "Alpedrete-Mataespesa"
+  },
+  "ES-WD-Q11681628": {
+   "name": "Alzira"
+  },
+  "ES-WD-Q3497373": {
+   "name": "Ametzola"
+  },
+  "ES-WD-Q3381106": {
+   "name": "Araia"
+  },
+  "ES-WD-Q12253835": {
+   "main": true
+  },
+  "ES-WD-Q2711916": {
+   "name": "Barcelona la Sagrera Meridiana"
+  },
+  "ES-WD-Q800445": {
+   "name": "Barcelona-Arc de Triomf"
+  },
+  "ES-WD-Q2435438": {
+   "name": "El Clot-Aragó"
+  },
+  "ES-WD-Q17100167": {
+   "name": "Barcelona-Torre Baró"
+  },
+  "ES-WD-Q5845804": {
+   "name": "Benalúa de Guadix"
+  },
+  "ES-WD-Q11681636": {
+   "name": "Benicàssim"
+  },
+  "ES-WD-Q2878333": {
+   "name": "Benifaio-Almussafes"
+  },
+  "ES-WD-Q3095996": {
+   "name": "Bilbao la Concordia"
+  },
+  "ES-WD-Q8779413": {
+   "name": "Bordils-Juià"
+  },
+  "ES-WD-Q5845885": {
+   "name": "Cabeza de Buey"
+  },
+  "ES-WD-Q5845891": {
+   "name": "Cabra del Santo Cristo y Alicún"
+  },
+  "ES-WD-Q8779661": {
+   "name": "Cádiz-Cortadura"
+  },
+  "ES-WD-Q5688092": {
+   "name": "Cádiz-Estadio"
+  },
+  "ES-WD-Q8779465": {
+   "name": "Camp-Redo"
+  },
+  "ES-WD-Q57986245": {
+   "name": "Campus Universitario Rabanales / Córdoba"
+  },
+  "ES-WD-Q5405001": {
+   "name": "Capçanes"
+  },
+  "ES-WD-Q5845960": {
+   "name": "Carcaixent"
+  },
+  "ES-WD-Q8779535": {
+   "name": "Cástrelo do Val-Verin-Campobecerros"
+  },
+  "ES-WD-Q5846055": {
+   "name": "Circuit Ricardo Tormo"
+  },
+  "ES-WD-Q3413992": {
+   "name": "Cubelles"
+  },
+  "ES-WD-Q3817337": {
+   "main": true
+  },
+  "ES-WD-Q8779700": {
+   "name": "Duesaigües-L’Argentera"
+  },
+  "ES-WD-Q8779874": {
+   "name": "Els Guiamets"
+  },
+  "ES-WD-Q18600407": {
+   "name": "Belmonte de Pria Feve"
+  },
+  "ES-WD-Q107976103": {
+   "name": "Las Rozas de Valdearroyo Feve"
+  },
+  "ES-WD-Q18603535": {
+   "name": "Torrelavega Centro Feve"
+  },
+  "ES-WD-Q12269412": {
+   "name": "Zorrotza Zorrozgoiti Feve"
+  },
+  "ES-WD-Q3780222": {
+   "name": "Guadalajara Estación",
+   "main": true
+  },
+  "ES-WD-Q8779897": {
+   "name": "Hostalric"
+  },
+  "ES-WD-Q8779235": {
+   "name": "L’Aldea-Amposta-Tortosa"
+  },
+  "ES-WD-Q8779272": {
+   "name": "L’Ametlla de Mar"
+  },
+  "ES-WD-Q8779280": {
+   "name": "L’Ampolla-El Perello-Deltebre"
+  },
+  "ES-WD-Q2536322": {
+   "name": "L’Hospitalet de Llobregat"
+  },
+  "ES-WD-Q107973842": {
+   "name": "La Pereda-Riosa"
+  },
+  "ES-WD-Q4891117": {
+   "name": "La Pobla de Segur"
+  },
+  "ES-WD-Q5846975": {
+   "name": "La Pobla Llarga"
+  },
+  "ES-WD-Q8840897": {
+   "name": "Las Zorreras-Navalquejigo"
+  },
+  "ES-WD-Q15296996": {
+   "name": "Les Borges Blanques"
+  },
+  "ES-WD-Q8779415": {
+   "name": "Les Borges del Camp"
+  },
+  "ES-WD-Q11008172": {
+   "name": "Llinars del Vallès"
+  },
+  "ES-WD-Q5846619": {
+   "main": true
+  },
+  "ES-WD-Q5846631": {
+   "name": "Los Molinos-Guadarrama"
+  },
+  "ES-WD-Q112041228": {
+   "name": "Madrid-Nuevos Ministerios"
+  },
+  "ES-WD-Q5847026": {
+   "name": "Madrid-Ramón y Cajal"
+  },
+  "ES-WD-Q8841582": {
+   "name": "Madrid-Recoletos"
+  },
+  "ES-WD-Q11681658": {
+   "name": "Marça-Falset"
+  },
+  "ES-WD-Q5846685": {
+   "name": "Massanassa"
+  },
+  "ES-WD-Q5846728": {
+   "name": "Moixent"
+  },
+  "ES-WD-Q8841080": {
+   "name": "Montcada i Reixac-Santa María"
+  },
+  "ES-WD-Q8841097": {
+   "name": "Mora la Nova"
+  },
+  "ES-WD-Q3381365": {
+   "name": "Nanclares-Langraiz"
+  },
+  "ES-WD-Q6389560": {
+   "name": "O Burgo Santiago"
+  },
+  "ES-WD-Q5639114": {
+   "name": "O Porriño"
+  },
+  "ES-WD-Q10949551": {
+   "name": "Ontinyent"
+  },
+  "ES-WD-Q8840968": {
+   "name": "Os Peares"
+  },
+  "ES-WD-Q5846608": {
+   "name": "Oviedo-Llamaquique"
+  },
+  "ES-WD-Q2537523": {
+   "name": "Pinar de Las Rozas"
+  },
+  "ES-WD-Q2553352": {
+   "name": "Platja de Castelldefels"
+  },
+  "ES-WD-Q2887410": {
+   "name": "Ponte Taboada"
+  },
+  "ES-WD-Q5552484": {
+   "name": "Pontedeume"
+  },
+  "ES-WD-Q509291": {
+   "name": "Pradell de la Teixeta"
+  },
+  "ES-WD-Q11920797": {
+   "name": "Puigverd de Lleida-Artesa de Lleida"
+  },
+  "ES-WD-Q11681675": {
+   "name": "Riba-Roja d’Ebre"
+  },
+  "ES-WD-Q5663877": {
+   "name": "Riells i Viabrea-Breda"
+  },
+  "ES-WD-Q5669764": {
+   "name": "Riudecanyes-Botarell"
+  },
+  "ES-WD-Q8841662": {
+   "name": "Sabadell Centre",
+   "main": true
+  },
+  "ES-WD-Q5846453": {
+   "name": "Salamanca-La Alamedilla"
+  },
+  "ES-WD-Q8841724": {
+   "name": "San Estevo do Sil"
+  },
+  "ES-WD-Q8841726": {
+   "name": "San Fernando Henares"
+  },
+  "ES-WD-Q7419074": {
+   "name": "Sant Andreu Arenal"
+  },
+  "ES-WD-Q8841713": {
+   "name": "Sant Celoni"
+  },
+  "ES-WD-Q5847123": {
+   "name": "Sant Gabriel"
+  },
+  "ES-WD-Q8841748": {
+   "name": "Sant Miquel de Gonteres"
+  },
+  "ES-WD-Q11681680": {
+   "name": "Sant Vicenç de Castellet"
+  },
+  "ES-WD-Q3755523": {
+   "name": "Santander-Feve",
+   "main": true
+  },
+  "ES-WD-Q3325675": {
+   "main": true
+  },
+  "ES-WD-Q801432": {
+   "name": "Sevilla Santa Justa",
+   "main": true
+  },
+  "ES-WD-Q8842320": {
+   "name": "Sevilla-Virgen del Rocío"
+  },
+  "ES-WD-Q2883095": {
+   "name": "Terrassa Est"
+  },
+  "ES-WD-Q8842068": {
+   "name": "Torreblanca (Castellón)"
+  },
+  "ES-WD-Q4464145": {
+   "name": "Uharte-Arakil"
+  },
+  "ES-WD-Q8842117": {
+   "name": "Ulldecona-Alcanar-La Senia"
+  },
+  "ES-WD-Q11681688": {
+   "name": "Uxes"
+  },
+  "ES-WD-Q8842135": {
+   "name": "Vacarisses"
+  },
+  "ES-WD-Q930745": {
+   "name": "Vacarisses-Torreblanca"
+  },
+  "ES-WD-Q8842162": {
+   "name": "Valencia Fuente San Luis-Hospital la Fe"
+  },
+  "ES-WD-Q3097922": {
+   "name": "Valencia-Cabanyal"
+  },
+  "ES-WD-Q5847434": {
+   "name": "Venta Mina-Siete Aguas"
+  },
+  "ES-WD-Q3330602": {
+   "main": true
+  },
+  "ES-WD-Q3320436": {
+   "name": "Vigo Urzáiz"
+  },
+  "ES-WD-Q8842259": {
+   "name": "Vila-Real"
+  },
+  "ES-WD-Q8842239": {
+   "name": "Vilamartin de Valdeorras"
+  },
+  "ES-WD-Q11681691": {
+   "name": "Vilariño de Conso – A Capela"
+  },
+  "ES-WD-Q5847496": {
+   "name": "Villanua – Letranz"
+  },
+  "ES-WD-Q6746669": {
+   "name": "Vimbodi i Poblet"
+  },
+  "ES-WD-Q2894373": {
+   "name": "Xátiva"
+  },
+  "ES-WD-Q5638301": {
+   "name": "Xirivella-Alqueries"
+  },
+  "ES-WD-Q8841056": {
+   "name": "Zaragoza Miraflores"
+  },
+  "IE-WD-Q2543742": {
+   "main": true
+  },
+  "ES-WD-Q5846337": {
+   "name": "Guadiana del Caudillo"
+  },
+  "DK-WD-Q9137918": {
+   "name": "Ålborg Vestby St."
+  },
+  "DK-WD-Q12341870": {
+   "name": "Årslev St."
+  },
+  "DK-WD-Q12310622": {
+   "name": "Eskilstrup St."
+  },
+  "DK-WD-Q12310642": {
+   "name": "Espergærde St."
+  },
+  "DK-WD-Q12313968": {
+   "name": "Gjesing St."
+  },
+  "DK-WD-Q12315895": {
+   "name": "Hedehusene St."
+  },
+  "DK-WD-Q12315902": {
+   "name": "Hedensted St."
+  },
+  "DK-WD-Q3248474": {
+   "name": "Hellerup St."
+  },
+  "DK-WD-Q2126022": {
+   "name": "Hirtshals St."
+  },
+  "DK-WD-Q12317829": {
+   "name": "Hørning St."
+  },
+  "DK-WD-Q2647550": {
+   "name": "Køge St."
+  },
+  "DK-WD-Q12322428": {
+   "name": "Kokkedal St."
+  },
+  "DK-WD-Q12324548": {
+   "name": "Lindholm St."
+  },
+  "DK-WD-Q801282": {
+   "name": "Nørreport St."
+  },
+  "DK-WD-Q11796080": {
+   "name": "Odense Sygehus St."
+  },
+  "DK-WD-Q3111405": {
+   "name": "Skagen St."
+  },
+  "DK-WD-Q9337516": {
+   "name": "Skalborg St."
+  },
+  "DK-WD-Q1825718": {
+   "name": "Snekkersten St."
+  },
+  "DK-WD-Q12336571": {
+   "name": "Spangsbjerg St."
+  },
+  "DK-WD-Q12337636": {
+   "name": "Støvring St."
+  },
+  "DK-WD-Q1993279": {
+   "name": "Struer St."
+  },
+  "DK-WD-Q12337999": {
+   "name": "Svendborg Vest St."
+  },
+  "DK-WD-Q2534443": {
+   "name": "Svenstrup St."
+  },
+  "DK-WD-Q12343485": {
+   "name": "Tønder Nord St."
+  },
+  "DK-WD-Q12339746": {
+   "name": "Trekroner St."
+  },
+  "DK-WD-Q2305499": {
+   "name": "Valby St."
+  },
+  "DK-WD-Q12340575": {
+   "name": "Varde Kaserne St."
+  },
+  "DK-WD-Q12340578": {
+   "name": "Varde Nord St."
+  },
+  "DK-WD-Q12340645": {
+   "name": "Vejle Sygehus St."
+  },
+  "DK-WD-Q12341149": {
+   "name": "Vipperød St."
+  },
+  "DK-WD-Q12334364": {
+   "name": "Sakskøbing St."
+  },
+  "BG-WD-Q97324774": {
+   "name": "Pazardzhik"
+  },
+  "BG-WD-Q7205164": {
+   "name": "Plovdiv"
+  },
+  "BG-WD-Q12298878": {
+   "name": "Burgas"
+  },
+  "BG-WD-Q97324822": {
+   "name": "Karlovo"
+  },
+  "BG-WD-Q7380655": {
+   "name": "Ruse"
+  },
+  "BG-WD-Q2095010": {
+   "name": "Sofia"
+  },
+  "BG-WD-Q7916008": {
+   "name": "Varna"
+  },
+  "CZ-WD-Q19400467": {
+   "name": "Břest Nadrazi"
+  },
+  "CZ-WD-Q11800687": {
+   "main": true
+  },
+  "CZ-WD-Q31209121": {
+   "name": "Ostrov nad Ohři"
+  },
+  "CZ-WD-Q22808398": {
+   "name": "Staré Město u Uherské Hradiště"
+  },
+  "CZ-WD-Q9361936": {
+   "name": "Trutnov hl.n."
+  },
+  "LT-WD-Q453936": {
+   "name": "Vilnius"
+  },
+  "LV-WD-Q2660080": {
+   "name": "Riga"
+  },
+  "MK-WD-Q20570413": {
+   "name": "Skopje"
+  },
+  "PL-WD-Q3283746": {
+   "name": "Częstochowa Osobowa"
+  },
+  "RS-WD-Q26235339": {
+   "name": "Leskovac"
+  },
+  "RS-WD-Q31183057": {
+   "name": "Kraljevo"
+  },
+  "ME-WD-Q54408517": {
+   "name": "Nikšić"
+  },
+  "RS-WD-Q101582370": {
+   "name": "Sombor"
+  },
+  "RS-WD-Q23933779": {
+   "name": "Sremska Mitrovica"
+  },
+  "RS-WD-Q31182414": {
+   "name": "Uzice"
+  },
+  "RS-WD-Q31182402": {
+   "name": "Prijepolje"
+  },
+  "ME-WD-Q31182437": {
+   "name": "Bijelo Polje"
+  },
+  "ME-WD-Q31182435": {
+   "name": "Mojkovac"
+  },
+  "ME-WD-Q3502897": {
+   "name": "Podgorica"
+  },
+  "ME-WD-Q4857956": {
+   "name": "Bar"
+  },
+  "ME-WD-Q31182442": {
+   "name": "Kolašin"
+  },
+  "RS-WD-Q31182938": {
+   "name": "Vladičin Han"
+  },
+  "MK-WD-Q110913582": {
+   "name": "Prilep"
+  },
+  "MK-WD-Q12906450": {
+   "name": "Kićevo"
+  },
+  "MK-WD-Q12906434": {
+   "name": "Veles"
+  },
+  "MK-WD-Q20741134": {
+   "name": "Kumanovo"
+  },
+  "RS-WD-Q4615348": {
+   "name": "Niš"
+  },
+  "FI-WD-Q6214189": {
+   "name": "Joensuu asema"
+  },
+  "FI-WD-Q2582463": {
+   "name": "Jyväskylä"
+  },
+  "FI-WD-Q4357286": {
+   "name": "Kuopio asema"
+  },
+  "FI-WD-Q801058": {
+   "name": "Lahti"
+  },
+  "FI-WD-Q4412038": {
+   "name": "Lappeenranta"
+  },
+  "FI-WD-Q3270319": {
+   "name": "Rovaniemi"
+  },
+  "FI-WD-Q801513": {
+   "name": "Tampere asema"
+  },
+  "FI-WD-Q765376": {
+   "name": "Turku asema"
+  },
+  "IT-WD-Q27794827": {
+   "main": true
+  },
+  "DE-WD-Q21169836": {
+   "main": true
+  },
+  "DE-WD-Q96276926": {
+   "name": "Fischach Bhf Schwab"
+  },
+  "DE-WD-Q106648441": {
+   "name": "Graben Gewerbepark Lechfeld"
+  },
+  "DE-WD-Q131607351": {
+   "name": "Münster-Roxel"
+  },
+  "DE-WD-Q66606207": {
+   "name": "Vöhl-Schmittlotheim"
+  },
+  "DE-WD-Q16894085": {
+   "name": "Leipzig Karlsruher Str"
+  },
+  "AT-WD-Q38018046": {
+   "name": "Grünau im Almtal"
+  },
+  "AT-WD-Q14386463": {
+   "name": "Horn NÖ"
+  },
+  "AT-WD-Q111167431": {
+   "name": "Taufkirchen an der Pram"
+  },
+  "AT-WD-Q111171657": {
+   "name": "Wallern im Burgenland"
+  },
+  "AT-WD-Q72830021": {
+   "name": "Aschau im Zillertal"
+  },
+  "AT-WD-Q100338227": {
+   "name": "St Andrä am Zicksee"
+  },
+  "AT-WD-Q38177190": {
+   "name": "Gießenbach in Tirol"
+  },
+  "AT-WD-Q38177006": {
+   "name": "Leithen bei Seefeld"
+  },
+  "AT-WD-Q116142659": {
+   "name": "St Martin im Sulmtal-Bergla"
+  },
+  "AT-WD-Q111166223": {
+   "name": "Weng bei Neumarkt"
+  },
+  "CH-WD-Q15275126": {
+   "name": "St. Peter-Molinis"
+  },
+  "AT-WD-Q680165": {
+   "name": "Wien Praterstern"
+  },
+  "IT-WD-Q102067691": {
+   "name": "Bologna Aeroporto"
+  },
+  "PL-WD-Q2685989": {
+   "name": "Warszawa Chopin"
+  },
+  "AT-WD-Q111171385": {
+   "main": true
+  },
+  "AT-WD-Q111044842": {
+   "name": "Inzing/Inn"
+  },
+  "AT-WD-Q106824028": {
+   "name": "Klaus/Pyhrnbahn"
+  },
+  "AT-WD-Q104600906": {
+   "name": "Altmünster/Traunsee"
+  },
+  "AT-WD-Q98929976": {
+   "name": "Buchberg/Kamp"
+  },
+  "AT-WD-Q37904306": {
+   "name": "Abfaltersbach/Drau"
+  },
+  "AT-WD-Q99337535": {
+   "name": "Zeiselmauer-Königstetten"
+  },
+  "AT-WD-Q801375": {
+   "name": "Rosenburg/Kamp"
+  },
+  "AT-WD-Q2516434": {
+   "name": "Wien Simmering"
+  },
+  "AT-WD-Q15917028": {
+   "name": "Wien Zentralfriedhof S-Bahn"
+  },
+  "IT-WD-Q30274542": {
+   "name": "L’Aquila Sassa NSI"
+  },
+  "ES-WD-Q2567895": {
+   "name": "Santa Susanna"
+  },
+  "CH-WD-Q7433271": {
+   "name": "Schwendi bei Grindelwald"
+  },
+  "CH-WD-Q7800985": {
+   "name": "Tiefenbach DFB"
+  },
+  "CH-WD-Q4936630": {
+   "name": "Bodio TI"
+  },
+  "CH-WD-Q10953216": {
+   "name": "Villette VD"
+  },
+  "CH-WD-Q15964142": {
+   "name": "Holderbank AG"
+  },
+  "CH-WD-Q5847212": {
+   "name": "Schwerzenbach ZH"
+  },
+  "CH-WD-Q15964109": {
+   "name": "Cugy FR"
+  },
+  "CH-WD-Q5846849": {
+   "name": "Ossingen"
+  },
+  "CH-WD-Q15964190": {
+   "name": "Muri AG"
+  },
+  "CH-WD-Q15272547": {
+   "name": "Riedmatt SZ"
+  },
+  "CH-WD-Q5509558": {
+   "name": "Furka DFB"
+  },
+  "CH-WD-Q15964228": {
+   "name": "San Antonino"
+  },
+  "CH-WD-Q15964241": {
+   "name": "Rüthi SG"
+  },
+  "CH-WD-Q22319067": {
+   "name": "Ranzo-San Abbondio"
+  },
+  "CH-WD-Q33451027": {
+   "name": "Fiesch-Feriendorf"
+  },
+  "CH-WD-Q5506810": {
+   "name": "Ftan Baraigla"
+  },
+  "CH-WD-Q3098196": {
+   "name": "Le Crêt-du-Locle"
+  },
+  "CH-WD-Q3098207": {
+   "name": "Le Locle-Col-des-Roches"
+  },
+  "CH-WD-Q15964081": {
+   "name": "Cossonay-Penthalaz"
+  },
+  "CH-WD-Q15241547": {
+   "name": "Langwies GR"
+  },
+  "BE-WD-Q537979": {
+   "name": "Arcades"
+  },
+  "DK-WD-Q12323445": {
+   "name": "Køge Nord St."
+  },
+  "AT-WD-Q99337534": {
+   "name": "St. Andrä-Wördern"
+  },
+  "PT-WD-Q579250": {
+   "main": true
+  },
+  "FI-WD-Q11875457": {
+   "name": "Helsinki Airport"
+  },
+  "SK-WD-Q52772546": {
+   "name": "Senica nad Myjavou"
+  },
+  "SE-WD-Q92591227": {
+   "name": "Smedstorp (Tomelilla kn) stn"
+  },
+  "SE-WD-Q10546761": {
+   "name": "Mölndal Nedre"
+  },
+  "SE-WD-Q115983224": {
+   "name": "Paarp (Helsingborg kn)"
+  },
+  "SE-WD-Q29392779": {
+   "name": "Trelleborg"
+  },
+  "DE-WD-Q106989671": {
+   "name": "Jülich An den Aspen"
+  },
+  "DE-WD-Q96279443": {
+   "name": "Margertshausen Bf"
+  },
+  "DE-WD-Q108331011": {
+   "name": "Nörvenich-Rommelsheim"
+  },
+  "DE-WD-Q62107364": {
+   "name": "Landsberg (b Halle/Saale) Petersdorfer Straße"
+  },
+  "DK-WD-Q15280893": {
+   "name": "Viby Jylland st"
+  },
+  "SE-WD-Q99520868": {
+   "main": true
+  },
+  "SE-WD-Q10436057": {
+   "main": true
+  },
+  "SE-WD-Q99510945": {
+   "main": true
+  },
+  "SE-WD-Q10684634": {
+   "main": true
+  },
+  "SE-WD-Q99496966": {
+   "main": true
+  },
+  "CH-WD-Q2082964": {
+   "main": true
+  },
+  "CH-WD-Q2157409": {
+   "main": true
+  },
+  "CH-WD-Q677588": {
+   "main": true
+  },
+  "CH-WD-Q15964070": {
+   "main": true
+  },
+  "CH-WD-Q455450": {
+   "main": true
+  },
+  "CH-WD-Q8001195": {
+   "main": true
+  },
+  "CH-WD-Q801665": {
+   "main": true
+  },
+  "CH-WD-Q31454658": {
+   "main": true
+  },
+  "CH-WD-Q7424333": {
+   "main": true
+  },
+  "CH-WD-Q4735625": {
+   "main": true
+  },
+  "CH-WD-Q5274922": {
+   "main": true
+  },
+  "CH-WD-Q800779": {
+   "main": true
+  },
+  "CH-WD-Q15108713": {
+   "main": true
+  },
+  "CH-WD-Q15082526": {
+   "main": true
+  },
+  "CH-WD-Q12174831": {
+   "main": true
+  },
+  "CH-WD-Q5846308": {
+   "name": "Gossau SG",
+   "main": true
+  },
+  "CH-WD-Q33506215": {
+   "main": true
+  },
+  "CH-WD-Q33506347": {
+   "main": true
+  },
+  "CH-WD-Q15964072": {
+   "main": true
+  },
+  "CH-WD-Q5242114": {
+   "main": true
+  },
+  "CH-WD-Q5347522": {
+   "main": true
+  },
+  "CH-WD-Q6000178": {
+   "main": true
+  },
+  "CH-WD-Q15094246": {
+   "main": true
+  },
+  "CH-WD-Q5846852": {
+   "main": true
+  },
+  "CH-WD-Q15964198": {
+   "main": true
+  },
+  "CH-WD-Q5846546": {
+   "main": true
+  },
+  "CH-WD-Q3097139": {
+   "main": true
+  },
+  "CH-WD-Q15964276": {
+   "main": true
+  },
+  "CH-WD-Q801081": {
+   "main": true
+  },
+  "CH-WD-Q800666": {
+   "main": true
+  },
+  "CH-WD-Q5845683": {
+   "main": true
+  },
+  "CH-WD-Q801576": {
+   "main": true
+  },
+  "CH-WD-Q801598": {
+   "main": true
+  },
+  "CH-WD-Q5567244": {
+   "main": true
+  },
+  "CH-WD-Q1960753": {
+   "main": true
+  },
+  "IT-WD-Q3970525": {
+   "name": "Pompei Scavi Archeologici"
+  },
+  "NO-WD-Q1410317": {
+   "name": "Oslo S"
+  },
+  "NO-WD-Q3095584": {
+   "name": "Trondheim S"
+  },
+  "CH-WD-Q682274": {
+   "main": true
+  },
+  "CH-WD-Q800397": {
+   "main": true
+  },
+  "CH-WD-Q137720009": {
+   "name": "Avry-sur-Matran CO"
+  },
+  "CH-WD-Q576514": {
+   "main": true
+  },
+  "CH-WD-Q4840457": {
+   "main": true
+  },
+  "CH-WD-Q15088450": {
+   "main": true
+  },
+  "CH-WD-Q4982310": {
+   "main": true
+  },
+  "CH-WD-Q106359311": {
+   "name": "Davesco Paese"
+  },
+  "CH-WD-Q31450402": {
+   "main": true
+  },
+  "CH-WD-Q800712": {
+   "main": true
+  },
+  "CH-WD-Q5377491": {
+   "main": true
+  },
+  "CH-WD-Q15089930": {
+   "name": "Erlenbach ZH Im Loo",
+   "main": true
+  },
+  "CH-WD-Q31454091": {
+   "name": "Hemishofen Dorf"
+  },
+  "CH-WD-Q15964151": {
+   "main": true
+  },
+  "CH-WD-Q5767755": {
+   "main": true
+  },
+  "CH-WD-Q1771183": {
+   "main": true
+  },
+  "CH-WD-Q33466019": {
+   "name": "Les Brenets poste"
+  },
+  "CH-WD-Q125678466": {
+   "name": "Martigny La Bâtiaz"
+  },
+  "CH-WD-Q15108744": {
+   "main": true
+  },
+  "CH-WD-Q29370": {
+   "main": true
+  },
+  "CH-WD-Q582292": {
+   "main": true
+  },
+  "CH-WD-Q106414443": {
+   "name": "Pollegio Piazza"
+  },
+  "CH-WD-Q508197": {
+   "main": true
+  },
+  "CH-WD-Q7386787": {
+   "main": true
+  },
+  "CH-WD-Q690055": {
+   "name": "Schaffhausen Durach",
+   "main": true
+  },
+  "CH-WD-Q29880198": {
+   "name": "Siblingen Siblingerhöhe"
+  },
+  "CH-WD-Q1709253": {
+   "main": true
+  },
+  "CH-WD-Q644577": {
+   "main": true
+  },
+  "CH-WD-Q801516": {
+   "name": "Thun Bälliz",
+   "main": true
+  },
+  "CH-WD-Q10640359": {
+   "main": true
+  },
+  "CH-WD-Q555254": {
+   "main": true
+  },
+  "CH-WD-Q5847390": {
+   "main": true
+  },
+  "CH-WD-Q33506578": {
+   "main": true
+  },
+  "CH-WD-Q5847525": {
+   "main": true
+  },
+  "CH-WD-Q5847532": {
+   "main": true
+  },
+  "CH-WD-Q15964311": {
+   "main": true
+  },
+  "FR-WD-Q102618789": {
+   "name": "Boulazac Isle Manoire"
+  },
+  "IT-WD-Q28966217": {
+   "name": "Catania Picanello"
+  },
+  "IT-WD-Q28671522": {
+   "main": true
+  },
+  "IT-WD-Q98932053": {
+   "name": "Napoli Traccia"
+  },
+  "IT-WD-Q28940947": {
+   "name": "Pistoia (CZ)"
+  },
+  "IT-WD-Q111767185": {
+   "name": "Ranchi del Nestoro"
+  },
+  "IT-WD-Q23706047": {
+   "name": "Reggio Via Fanti - Tribunale"
+  },
+  "IT-WD-Q3970626": {
+   "name": "Bari Quintino Sella"
+  },
+  "IT-WD-Q3969596": {
+   "name": "Bari Fesca-San Girolamo"
+  },
+  "HR-WD-Q140377": {
+   "name": "Zagreb Glavni kolodvor",
+   "main": true
+  },
+  "AT-WD-Q800786": {
+   "name": "Friedberg in Stmk"
+  },
+  "AT-WD-Q99337556": {
+   "name": "Schwarzenau im Waldviertel"
+  },
+  "AT-WD-Q99337554": {
+   "name": "Göpfritz an der Wild"
+  },
+  "AT-WD-Q37894498": {
+   "name": "Tulln/Donau"
+  },
+  "AT-WD-Q56907780": {
+   "name": "Kaltenbrunnen im Montafon"
+  },
+  "AT-WD-Q111267121": {
+   "name": "Neudorf bei Parndorf"
+  },
+  "AT-WD-Q801101": {
+   "name": "Linz/Donau Urfahr"
+  },
+  "AT-WD-Q111171567": {
+   "name": "Schützen am Gebirge Bahnhof"
+  },
+  "AT-WD-Q37812769": {
+   "name": "Maria Rain in Ktn"
+  },
+  "AT-WD-Q116209349": {
+   "name": "Au bei Bad Wimsbach"
+  },
+  "AT-WD-Q116191025": {
+   "name": "Bergham bei Linz"
+  },
+  "AT-WD-Q72833868": {
+   "name": "Silz in Tirol"
+  },
+  "AT-WD-Q111705304": {
+   "name": "Bergham bei Linz Am Dürrweg"
+  },
+  "AT-WD-Q15975097": {
+   "name": "Altenstadt (Feldkirch)"
+  },
+  "AT-WD-Q116209587": {
+   "name": "Blankenberg bei Vorchdorf"
+  },
+  "AT-WD-Q86299105": {
+   "name": "Breiteneich bei Horn"
+  },
+  "AT-WD-Q32607493": {
+   "name": "Breitenstein am Semmering"
+  },
+  "AT-WD-Q111172304": {
+   "name": "Breitensee bei Marchegg"
+  },
+  "AT-WD-Q56900860": {
+   "name": "Bludenz Brunnenfeld-Stallehr"
+  },
+  "AT-WD-Q83355638": {
+   "name": "Eichberg am Semmering"
+  },
+  "AT-WD-Q111704268": {
+   "name": "Eching bei Bürmoos"
+  },
+  "AT-WD-Q111705312": {
+   "name": "Gmunden Engelhof"
+  },
+  "AT-WD-Q100704727": {
+   "name": "Gaisruck bei Stockerau"
+  },
+  "AT-WD-Q15975100": {
+   "name": "Gisingen (Feldkirch)"
+  },
+  "AT-WD-Q111171992": {
+   "name": "Gerasdorf bei Wien"
+  },
+  "AT-WD-Q56887337": {
+   "name": "Hatlerdorf (Dornbirn)"
+  },
+  "AT-WD-Q72834078": {
+   "name": "Hopfgarten im Brixental Berglift"
+  },
+  "AT-WD-Q99337559": {
+   "name": "Hirschbach bei Gmünd"
+  },
+  "AT-WD-Q111703258": {
+   "name": "Hofern bei Retz"
+  },
+  "AT-WD-Q56887349": {
+   "name": "Haselstauden (Dornbirn)"
+  },
+  "AT-WD-Q100704730": {
+   "name": "Hausleiten bei Stockerau"
+  },
+  "AT-WD-Q56910909": {
+   "name": "Irschen in Ktn"
+  },
+  "AT-WD-Q116203442": {
+   "name": "Itzling OÖ"
+  },
+  "AT-WD-Q56887325": {
+   "name": "Klaus in Vlbg"
+  },
+  "AT-WD-Q116209548": {
+   "name": "Mittlere Au OÖ"
+  },
+  "AT-WD-Q85847003": {
+   "name": "Purkersdorf bei Wien Sanatorium"
+  },
+  "AT-WD-Q111703248": {
+   "name": "St. Pölten Alpenbahnhof-Kaiserwald"
+  },
+  "AT-WD-Q104833877": {
+   "name": "Purkersdorf bei Wien Zentrum"
+  },
+  "AT-WD-Q98988072": {
+   "name": "Rohrendorf bei Krems"
+  },
+  "AT-WD-Q116203450": {
+   "name": "Stefansdorf bei Peuerbach"
+  },
+  "AT-WD-Q111704269": {
+   "name": "St. Georgen bei Salzburg"
+  },
+  "AT-WD-Q84019539": {
+   "name": "Steinhaus am Semmering"
+  },
+  "AT-WD-Q100733700": {
+   "name": "Sierndorf bei Stockerau"
+  },
+  "AT-WD-Q25400353": {
+   "name": "St. Jodok am Brenner"
+  },
+  "AT-WD-Q116142661": {
+   "name": "Dietmannsdorf im Sulmtal"
+  },
+  "AT-WD-Q72834103": {
+   "name": "Kitzbühel Schwarzsee"
+  },
+  "AT-WD-Q112167205": {
+   "name": "Schützen am Gebirge Bahnhst"
+  },
+  "AT-WD-Q56887350": {
+   "name": "Schwarzach in Vlbg"
+  },
+  "AT-WD-Q114052024": {
+   "name": "Schüttdorf Tischlerhäusl"
+  },
+  "AT-WD-Q15975102": {
+   "name": "Tisis (Feldkirch)"
+  },
+  "AT-WD-Q115526243": {
+   "name": "Linz/Donau Untergaumberg"
+  },
+  "AT-WD-Q96952345": {
+   "name": "Wankham bei Attnang"
+  },
+  "AT-WD-Q116142673": {
+   "name": "Wies in Stmk Markt"
+  },
+  "AT-WD-Q112167283": {
+   "name": "Wulkaprodersdorf Bahnhst"
+  },
+  "AT-WD-Q98947085": {
+   "name": "Altenhof/Kamp"
+  },
+  "AT-WD-Q111703376": {
+   "name": "St. Pölten Alpenbahnhof-Kaiserwald"
+  },
+  "AT-WD-Q123193555": {
+   "name": "Krems/Donau Campus-Kunstmeile"
+  },
+  "AT-WD-Q99423731": {
+   "name": "St. Pölten Traisenpark"
+  },
+  "AT-WD-Q111267381": {
+   "name": "Wr Neustadt Anemonensee"
+  },
+  "AT-WD-Q111702964": {
+   "name": "Gmünd NÖ"
+  },
+  "AT-WD-Q111702959": {
+   "name": "Dietmanns Gmünd"
+  },
+  "SE-WD-Q115983179": {
+   "main": true
+  },
+  "IT-WD-Q29366606": {
+   "main": true
+  },
+  "CZ-WD-Q18817194": {
+   "name": "Majdalena zast"
+  },
+  "CZ-WD-Q11786026": {
+   "name": "Mosty u Jablunkova z"
+  },
+  "CZ-WD-Q12046775": {
+   "name": "Praha-Horni Mecholup"
+  },
+  "CZ-WD-Q18590823": {
+   "name": "Praha-Horni Pocernic"
+  },
+  "CZ-WD-Q18430777": {
+   "name": "Velesyn mesto"
+  },
+  "ES-WD-Q112041205": {
+   "name": "Madrid Sol"
+  },
+  "ES-WD-Q2280874": {
+   "name": "Universidad Pontificia De Comillas"
+  },
+  "ES-WD-Q5846299": {
+   "name": "Getafe S 3"
+  },
+  "ES-WD-Q112043133": {
+   "name": "Madrid Villaverde Alto"
+  },
+  "ES-WD-Q5392287": {
+   "name": "Sant Sadurní d’Anoia"
+  },
+  "ES-WD-Q2485421": {
+   "main": true
+  },
+  "ES-WD-Q4890615": {
+   "name": "Molins de Rei"
+  },
+  "ES-WD-Q2771988": {
+   "name": "Sant Joan Despí"
+  },
+  "ES-WD-Q508610": {
+   "name": "Rubí Can Vallhonrat"
+  },
+  "ES-WD-Q8841717": {
+   "name": "Sant Cugat Coll Favà"
+  },
+  "ES-WD-Q8841071": {
+   "name": "Montcada Ripollet"
+  },
+  "ES-WD-Q8841869": {
+   "name": "Santa Perpètua de Mogoda La Florida"
+  },
+  "ES-WD-Q8779861": {
+   "name": "Granollers Canovelles"
+  },
+  "ES-WD-Q8841803": {
+   "name": "Sant Quirze de Besora"
+  },
+  "ES-WD-Q8841073": {
+   "name": "Montcada i Reixac"
+  },
+  "ES-WD-Q4890579": {
+   "name": "Sant Andreu de Llavaneres"
+  },
+  "ES-WD-Q533146": {
+   "name": "Massalfassar"
+  },
+  "ES-WD-Q8840975": {
+   "name": "Les Valls"
+  },
+  "ES-WD-Q5486979": {
+   "name": "Platja de Gandia"
+  },
+  "ES-WD-Q3497419": {
+   "name": "Zorrotza"
+  },
+  "ES-WD-Q13580955": {
+   "name": "Lutxana"
+  },
+  "ES-WD-Q5845694": {
+   "name": "Arakaldo"
+  },
+  "ES-WD-Q5672229": {
+   "name": "Torreblanca (Málaga)"
+  },
+  "ES-WD-Q579852": {
+   "name": "Villanueva del Ariscal y Olivares"
+  },
+  "ES-WD-Q2918304": {
+   "name": "Antequera AV",
+   "main": true
+  },
+  "FR-WD-Q120757397": {
+   "name": "La Couronne Charente"
+  },
+  "IT-WD-Q3970850": {
+   "name": "San Severo Piazza della Costituzione"
+  },
+  "IT-WD-Q16609753": {
+   "name": "Rossano Stazione"
+  },
+  "IE-WD-Q3969552": {
+   "name": "Dún Laoghaire Mallin"
+  },
+  "AT-WD-Q127375690": {
+   "name": "Weststeiermark Banhof"
+  },
+  "IT-WD-Q139990150": {
+   "name": "Valle di Maddaloni PES"
+  }
+ }
+}
